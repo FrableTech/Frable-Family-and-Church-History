@@ -10,8 +10,8 @@ Start with [P40](Source/Lineage.md#P40). Follow Amanda (P29) into the [Oklahoma 
 
 ## Indexes
 
-- [40 people](Source/People.csv) and their selected parent relationships
-- [106 citations and leads](Source/Citations.csv), including family testimony S000. F01–F05 and C01–C04 identify narrative sections. A single publication may have multiple page references.
+- [43 people](Source/People.csv) and their selected parent relationships
+- [112 citations and leads](Source/Citations.csv), including family testimony S000. F01–F05 and C01–C04 identify narrative sections. A single publication may have multiple page references.
 - [70 monthly directory links](Source/Kona-Media.csv) identified by K plus year and month
 - [Recording accession template](Source/Recordings.csv)
 
@@ -24,6 +24,8 @@ The Markdown files retain the research text offline. External websites, archive 
 - [The Musselman and Mosimann line | From Pennsylvania back to the Emmental](https://chatgpt.com/space/page_9d9be8b2786881919ae77c302fdb3767)
 
 [Sachse branch · Elizabeth Emma and Emma Edith](Family-History/Sachse.md)
+
+[Thomas Woods, Rosetta Ball and the Chester households](Family-History/Chester.md)
 
 ## Continue the research
 

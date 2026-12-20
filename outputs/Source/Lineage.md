@@ -158,11 +158,11 @@
 
 <a id="P36"></a>
 
-**P36 · Thomas Henry Woods**  Father named in Raymond’s obituary. [S102](Sources.md#S102)
+**P36 · Thomas Henry Woods** 1858–1916. Born in Illinois. Married Rosetta January 13, 1902. [Chester](../Family-History/Chester.md) · S102 S106 S107
 
 <a id="P37"></a>
 
-**P37 · Rosetta Ball Woods**  Mother named in Raymond’s obituary. [S102](Sources.md#S102)
+**P37 · Rosetta C. Ball Woods** 1867–1909. July 4 or 8 disputed. [Chester](../Family-History/Chester.md) · S102 S106 S107 S108
 
 <a id="P38"></a>
 
@@ -175,3 +175,15 @@
 <a id="P40"></a>
 
 **P40 · Family narrator**  Parents P29 + P16. Child of Amanda and Brian. Personal name omitted. [S100](Sources.md#S100)
+
+<a id="P41"></a>
+
+**P41 · Teddy Woods** Parents P36 + P37. A home with E. H. Ball was reported in 1916. [Chester](../Family-History/Chester.md) · S106
+
+<a id="P42"></a>
+
+**P42 · Lois Woods** Parents P36 + P37. Reportedly adopted by uncle D. C. Ball. [Chester](../Family-History/Chester.md) · S106
+
+<a id="P43"></a>
+
+**P43 · Thomas Woods** Parents P36 + P37. Infant, born and died March 23, 1909. [Chester](../Family-History/Chester.md) · S106 S107

@@ -18,6 +18,8 @@ class P32,P33,P30,P31,P29 woods
 style P40 fill:#173650,color:#fff
 ```
 
+[Thomas, Rosetta and Raymond’s siblings in Chester](Chester.md)
+
 ## The box supper
 
 Ruby and her twin Ruth Leola were born December 9, 1913 on their parents’ homestead northwest of Longdale. Ruby graduated at sixteen and later taught in a one-room school. At a community supper, Raymond bought the decorated supper box Ruby had prepared. They shared the meal, and on January 12, 1934 they married in Fairview. Ruby later kept the books for Raymond’s fuel business and taught Sunday school at Central Christian Church. [S102](../Source/Sources.md#S102) · [S103](../Source/Sources.md#S103)

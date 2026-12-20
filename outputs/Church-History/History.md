@@ -76,6 +76,8 @@ The [S014](../Source/Sources.md#S014) [1975 minutes](https://bfchistory.org/conf
 
 ## Oklahoma · Ruby Riley Woods and the Fairview congregation
 
+Raymond’s father Thomas Woods belonged to the Christian Church. Rev. J. C. Shuck conducted his August 28, 1916 funeral at Chester schoolhouse. The obituary does not specify his congregation. [S106](../Source/Sources.md#S106)
+
 Ruby (P33) taught adults at Central Christian Church in Fairview and helped with bereavement care. In nearby Woodward, Kennith and Vicki married at First Christian Church in 1967. Their son-in-law Brian Frable was listed as officiant for Kennith’s 2025 graveside service. [Family account and notices](../Family-History/Woods.md) · [S101](../Source/Sources.md#S101) · [S103](../Source/Sources.md#S103)
 
 ## Where to recover original material
