@@ -505,3 +505,19 @@
 <a id="S125"></a>
 
 **S125** · [Pennsylvania State Archives, Lackawanna marriage dockets vols. 108–111, roll 12924](https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=5) · P24 P25 · Candidate only.
+
+<a id="S126"></a>
+
+**S126** · [History of Wayne, Pike, and Monroe counties, Eldred Township, Moses Frable paragraph](https://ldsgenealogy.com/PA/books/History-of-Wayne-Pike-and-Monroe-counties-Pennsylvania-part-199.htm) · Kunkletown research, connection to P24 open.
+
+<a id="S127"></a>
+
+**S127** · [Pennsylvania State Archives, Northampton warrant register, F 216 and F 225](https://www.phmc.state.pa.us/bah/dam/Rg/di/r17-88WarrantRegisters/NorthamptonPages/r17_88NorthamptonCountyWarrantRegisterTranscription.pdf#page=39) · Kunkletown research, connection to P24 open.
+
+<a id="S128"></a>
+
+**S128** · [Gower genealogy, Maria Gower entry 12](https://www.seekingmyroots.com/members/files/G002850.pdf#page=17) · Kunkletown research, connection to P24 open.
+
+<a id="S129"></a>
+
+**S129** · [WikiTree, Moses Fravel, uncertain Swiss attribution](https://www.wikitree.com/wiki/Fravel-211) · Kunkletown research, connection to P24 open.

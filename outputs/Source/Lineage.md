@@ -104,7 +104,7 @@
 
 <a id="P24"></a>
 
-**P24 · Louis Frable**  Father named in Senior’s obituary. [S076](../Source/Sources.md#S076) [original](https://www.genealogybuff.com/pa/pa-wayne.htm)
+**P24 · Louis Frable**  [Kunkletown connection under investigation](../Family-History/Kunkletown.md).  Father named in Senior’s obituary. [S076](../Source/Sources.md#S076) [original](https://www.genealogybuff.com/pa/pa-wayne.htm)
 
 <a id="P25"></a>
 
