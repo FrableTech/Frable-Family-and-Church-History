@@ -653,3 +653,11 @@
 <a id="S162"></a>
 
 **S162** · [Michigan Messenger, August 1998, p. 13, Henry Josephus Woods](https://suvcwmi.net/messenger/1998/V7_N1.pdf#page=13) · Unconnected Darke County comparison.
+
+<a id="S163"></a>
+
+**S163** · [1850 Huron County Ohio, p. 75B, Henry Wood with Burdett and Rhoda](https://www.us-census.org/pub/usgenweb/census/oh/huron/1850/pg0072a.txt) · Unconnected candidate.
+
+<a id="S164"></a>
+
+**S164** · [Henry Bourdette Wood, cemetery compilation, competing identification](https://peoplelegacy.com/henry_bourdette_wood-0i0y6e) · Unconnected candidate.

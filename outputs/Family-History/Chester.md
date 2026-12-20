@@ -53,6 +53,12 @@ The most useful next evidence would be a Liverpool record naming Thomas’s pare
 
 A [Roots Surname List update from October 1999](../Source/Sources.md#S159) pairs Henry Woods with Sarah under McKinley and gives an Illinois-to-Oklahoma research scope. The submitted date range is 1800–1875 and the researcher code is woodstr. The range does not establish individual birth or death dates. This predates the current research and may help locate earlier family research. It supplies no parents, Ohio county or record connecting Thomas to the couple. No contact identity has been verified and no outreach has been made.
 
+## Search for the Liverpool Henry, born about 1834
+
+The search target is the Ohio-born Henry aged 26 in 1860 and 36 in 1870. Henry Josephus in Darke County is too old to match those entries closely.
+
+Available USGenWeb 1850 Ohio index directories were checked across 41 counties, with partial transcription coverage. The one Ohio-born teenage Henry surfaced in Huron County: [page 75B, household 983/1009](../Source/Sources.md#S163) lists Henry Wood, fifteen, a student, with Burdett Wood, 48, born New York, Rhoda, 43, born Ohio, and several younger household members. Relationships are not stated. A [cemetery compilation](../Source/Sources.md#S164) identifies Henry Bourdette Wood, born about 1834 in Huron County, married to Elizabeth McElhany, and died April 12, 1873. That may explain this teenager, but needs record comparison. No link to Sarah McKinley or Thomas was found. This partial index search cannot exclude unindexed households elsewhere.
+
 ## Darke County Woods family under comparison
 
 [Samuel’s county biography](../Source/Sources.md#S160) identifies his parents as Henry and Jane. Their route ran through Hamilton and Preble counties to Darke County. Henry died in 1853 and Jane in 1841.
