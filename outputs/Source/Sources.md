@@ -493,3 +493,15 @@
 <a id="S122"></a>
 
 **S122** · [1900 census, T623 roll 1343, PDF page 101](https://archive.org/details/12thcensusofpopu1343unit/page/n100/mode/1up) · Woods County, Bishop Township, ED 216 · [Sheet 7B](Originals/Ball-1900-7B.jpg) · [Lines 89–91](Originals/Ball-1900-rows.png) · P44 P45 P37. Public federal census records.
+
+<a id="S123"></a>
+
+**S123** · [Lackawanna 1913 license 1399, vol. 111 p. 457, groom index and recording practices](https://lackawanna.pagenweb.org/marriages/marriage442.html) · P24 P25 · Candidate only.
+
+<a id="S124"></a>
+
+**S124** · [Same license, bride index under Saxe](https://www.lackawannapagenweb.com/marriages/marriage445.html) · P24 P25 · Candidate only.
+
+<a id="S125"></a>
+
+**S125** · [Pennsylvania State Archives, Lackawanna marriage dockets vols. 108–111, roll 12924](https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=5) · P24 P25 · Candidate only.
