@@ -521,3 +521,23 @@
 <a id="S129"></a>
 
 **S129** · [WikiTree, Moses Fravel, uncertain Swiss attribution](https://www.wikitree.com/wiki/Fravel-211) · Kunkletown research, connection to P24 open.
+
+<a id="S130"></a>
+
+**S130** · [WikiTree, younger Levi Fravel, proposed son](https://www.wikitree.com/wiki/Fravel-212) · Kunkletown migration research only.
+
+<a id="S131"></a>
+
+**S131** · [SAR Magazine, October 1953, Fravel and Frable genealogy notice](https://www.sar.org/wp-content/uploads/2020/01/XLVIII-NO.2_OCTOBER-1953.pdf#page=15) · Kunkletown migration research only.
+
+<a id="S132"></a>
+
+**S132** · [Rupp, Thirty Thousand Names, list 104, p. 168](https://archive.org/details/collectionofupwa00rupp/page/168/mode/1up) · Kunkletown migration research only.
+
+<a id="S133"></a>
+
+**S133** · [Egle, Names of Foreigners, Philadelphia oaths, Frevel p. 250](https://archive.org/details/namesofforeigner00eglew/page/250/mode/1up) · Kunkletown migration research only.
+
+<a id="S134"></a>
+
+**S134** · [Pennsylvania State Archives, passenger list coverage](https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/ships-passenger-lists) · Kunkletown migration research only.
