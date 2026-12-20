@@ -553,3 +553,27 @@
 <a id="S137"></a>
 
 **S137** · [1910 Bishop Township, Major County ED 167, sheet 2A lines 10–15, Lois Woods with Daniel C. Ball](https://archive.org/details/13thcensus1910po1262unit/page/n6/mode/1up) · NARA roll 1262, PDF page 7 · [Rows](Originals/Woods-1910-2A.jpg) · P42
+
+<a id="S138"></a>
+
+**S138** · [1860 Fulton, Liverpool, M653-179, p. 90, lines 26–28, Henry Woods](https://www.us-census.org/pub/usgenweb/census/il/fulton/1860/pg00059.txt) · P36 candidate comparison only.
+
+<a id="S139"></a>
+
+**S139** · [1870 Fulton, Liverpool, M593-223, p. 168B, lines 22–30, Henry Woods](https://www.us-census.org/pub/usgenweb/census/il/fulton/1870/liverpool1.txt) · P36 candidate comparison only.
+
+<a id="S140"></a>
+
+**S140** · [Fulton County marriages, Woods entries for McKinley and Hill](https://www.genealogytrails.com/ill/fulton/marriagesW.html) · P36 candidate comparison only.
+
+<a id="S141"></a>
+
+**S141** · [1860 Montgomery, p. 113, family 859, John Woods](https://www.us-census.org/pub/usgenweb/census/il/montgomery/1860/pg00103.txt) · P36 candidate comparison only.
+
+<a id="S142"></a>
+
+**S142** · [1870 Montgomery, p. 290B, family 94, John Wood](https://www.us-census.org/pub/usgenweb/census/il/montgomery/1870/pg0289a.txt) · P36 candidate comparison only.
+
+<a id="S143"></a>
+
+**S143** · [1860 Peoria, p. 170, family 1416, Richard Woods](https://www.us-census.org/pub/usgenweb/census/il/peoria/1860/pg00165.txt) · P36 candidate comparison only.

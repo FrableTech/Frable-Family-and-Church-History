@@ -12,13 +12,25 @@ The [Chester Cemetery register](https://www.okcemeteries.net/major/chester/chest
 
 ## Thomas’s parents and the Illinois search
 
-Both census entries report Illinois as the birthplace of Thomas, his father and his mother. Neither names the parents. The records may reflect the same informant. Search both Wood and Woods for a child about two in 1860, twelve in 1870 and twenty-two in 1880. Prioritize households with Illinois-born parents, then look for a sibling obituary or estate naming Thomas in Oklahoma before attaching a couple.
+Both census entries report Illinois as the birthplace of Thomas, his father and his mother. Neither names the parents. The records may reflect the same informant. The June 9, 1858 birth date implies ages one, eleven and twenty-one on June 1 in 1860, 1870 and 1880 respectively. Allow for enumerators recording ages at the visit. Prioritize households with Illinois-born parents, then look for a sibling obituary or estate naming Thomas in Oklahoma before attaching a couple.
 
 **June 14, 1900.** [Bishop Township, sheet 8A, line 49](../Source/Sources.md#S135) · [Read the row](../Source/Originals/Woods-1900-8A.jpg). The surname appears to read Wood. Thomas H., a single farmer aged 41, reported June 1858. The census reference date was June 1, before his birthday. The month, year, township and marital status strongly support this identification. Rosetta appears on the preceding sheet with Daniel Ball.
 
 **1910.** [Bishop Township, sheet 4B, household 83](../Source/Sources.md#S136) · [Read lines 78–81](../Source/Originals/Woods-1910-4B.jpg). Tom H. Woods, a widowed farmer aged 51, lived with two sons and a nephew. The sons appear as Cecil G., six, and Woodard R., five. Both were born in Oklahoma to an Illinois father and Iowa mother. The younger boy’s age fits Raymond Willard, but the names differ. Neither identification with Raymond or Teddy is settled. Ira Ball, 22, is explicitly recorded as Tom’s nephew.
 
 [Sheet 2A, household 26](../Source/Sources.md#S137) · [Read lines 10–15](../Source/Originals/Woods-1910-2A.jpg). Lois Woods, two, appears as niece of Daniel C. Ball, whose given name is overwritten. This supports the family connection described in Thomas’s obituary. The census cannot establish a legal adoption. Lois’s row lists Indiana for her father, conflicting with Thomas’s own entries.
+
+## Illinois households under review
+
+**Liverpool Township, Fulton County.** The strongest name and age match in the available transcriptions appears twice. In [1860, page 90](../Source/Sources.md#S138), Thomas H. Woods, two, lived with Henry Woods, 26, a broom maker, and Sarah Woods, 21. Both adults were born in Ohio. In [1870, page 168B](../Source/Sources.md#S139), Thomas H. Woods, eleven, lived with Henry, 36, an Ohio-born carpenter, and Mary, 27, born in Illinois. Franklin Woods, nine, and Flora and Laura Hill, nine and seven, were also in the household.
+
+The [Fulton marriage index](../Source/Sources.md#S140) lists Henry Woods with Sarah E. McKinley on September 17, 1857 (B, p. 364, no. 218), and Henry Woods with Mary Hill on December 1, 1864 (D, p. 48, no. 274). The Hill children make the second marriage a useful clue. Neither census states relationships. The marriages may involve the same Henry, but the index alone cannot establish this.
+
+**Why the connection remains open.** The two Ohio birthplaces conflict with the Illinois entries in Oklahoma. Look for a Fulton County guardianship naming Thomas and Franklin, and trace Franklin’s later obituaries for a brother in Oklahoma. A record showing the Liverpool Thomas elsewhere after 1893 could rule him out.
+
+**Other candidates.** John and Elizabeth, both born in Tennessee, appear with Thomas in Montgomery County in [1860](../Source/Sources.md#S141) and [1870](../Source/Sources.md#S142). His ages of three and thirteen run about two years older than expected. In [Peoria in 1860](../Source/Sources.md#S143), Thomas, three, lived with Irish-born Richard and Bridget Woods. Neither household fits the later birthplace reports.
+
+This comparison used the available USGenWeb indexes and transcriptions for parts of 23 Illinois counties across the two years. Coverage varies by year and township. The original Illinois images have not been checked. No parents have been assigned to Thomas.
 
 ## Where the children went
 
