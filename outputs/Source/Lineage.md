@@ -108,7 +108,7 @@
 
 <a id="P25"></a>
 
-**P25 · Elizabeth Sachse Frable**  Mother named in Senior’s obituary. [S076](../Source/Sources.md#S076) [original](https://www.genealogybuff.com/pa/pa-wayne.htm)
+**P25 · Elizabeth Sachse Frable**  Mother named in Senior’s obituary. [Elizabeth Emma and the Sachse household](../Family-History/Sachse.md) · S095–S099. [S076](../Source/Sources.md#S076) [original](https://www.genealogybuff.com/pa/pa-wayne.htm)
 
 <a id="P26"></a>
 

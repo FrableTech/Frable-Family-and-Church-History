@@ -56,6 +56,6 @@ classDef direct fill:#ddf4ef,color:#074b46,stroke:#21877d
 classDef focus fill:#173650,color:#ffffff,stroke:#173650
 ```
 
-[People and evidence](../Source/Lineage.md) · [Peter and the two Jakobs](../Family-History/Peter.md) · [Family history](../Family-History/History.md)
+[Sachse branch · P25](../Family-History/Sachse.md) · [People and evidence](../Source/Lineage.md) · [Peter and the two Jakobs](../Family-History/Peter.md) · [Family history](../Family-History/History.md)
 
 Follow P12 Allen to Brian. His brothers William and Harvey connect the family to publishing and radio ministry. P19 David E. was Betty Lou’s father. P20 David A. was her brother.

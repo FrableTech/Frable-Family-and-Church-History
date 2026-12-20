@@ -381,3 +381,23 @@
 <a id="S094"></a>
 
 **S094** · [Lauperswil contents, 1715–1724 movements](https://www.query.sta.be.ch/Dateien/19/D95477.pdf#page=2) · [Research lead](../Family-History/Peter.md) · P05 P06 P07
+
+<a id="S095"></a>
+
+**S095** · [Walford D. Frable obituary, Scranton Times](https://www.legacy.com/us/obituaries/thetimes-tribune/name/walford-frable-obituary?id=17031302) · [P25 research](../Family-History/Sachse.md)
+
+<a id="S096"></a>
+
+**S096** · [Arthur Harold Frable, Ancestry member tree](https://www.ancestry.se/genealogy/records/arthur-frable-24-fts38m) · [P25 research](../Family-History/Sachse.md)
+
+<a id="S097"></a>
+
+**S097** · [WikiTree date comparison, Sachse-43 and memorial 129949458](https://plus.wikitree.com/Profiles/Suggestions/ALL/575_1800-1899_31.htm) · [P25 research](../Family-History/Sachse.md)
+
+<a id="S098"></a>
+
+**S098** · [Emma Edith Sachse, compiled family and census citation](https://www.wikitree.com/wiki/Sachse-41) · [P25 research](../Family-History/Sachse.md)
+
+<a id="S099"></a>
+
+**S099** · [1900 Roaring Brook census, older Emma Sachs, cited via S098, image unchecked](https://www.familysearch.org/ark:/61903/1:1:M334-7YH) · [P25 research](../Family-History/Sachse.md)
