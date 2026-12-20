@@ -2,22 +2,36 @@
 
 [Woods family](Chester.md) · [Diagram](../Diagrams/Ball.svg) · [Evidence register](../Source/Sources.md#S112)
 
-**Working hypothesis.** For continuing the tree, treat D. C. Ball as Daniel Charles Ball and place Rosetta C. Ball as his daughter. Treat Daniel S. Ball and Alvira C. Ball as the proposed parents of D. C. This is a research hypothesis, not a confirmed relationship. Keep the original evidence gap visible until a record names Rosetta or identifies D. C.’s parents.
+**1900 household.** The [Oklahoma Soundex card](../Source/Originals/Ball-Soundex-1900.png) lists Rosetta C. as Daniel’s daughter. Her August 1867 birth matches the [Chester register](https://www.okcemeteries.net/major/chester/chester.htm). This supersedes the earlier suggestion that she was Daniel Charles’s daughter. Daniel Charles remains a possible brother.
 
-## Continue upward from the open connection
+## Census evidence
 
-The next upward branch is Daniel S. Ball and Alvira C. Ball. Keep their parents and birthplaces blank until a census, marriage, probate or church record identifies them. Search the surname with Daniel S., Daniel, Alvira, Elvira and Alvera, then compare ages, household members and migration before attaching a parent.
+On June 13, 1900, the enumerator recorded the following household on [sheet 7B](../Source/Originals/Ball-1900-7B.jpg), PDF page 101 of [NARA T623, roll 1343](https://archive.org/details/12thcensusofpopu1343unit/page/n100/mode/1up). Columns 13–15 give the three birthplaces.
+
+![Lines 89–91](../Source/Originals/Ball-1900-rows.png)
+
+| Line | Relationship to Daniel | Born | Father born | Mother born |
+|---|---|---|---|---|
+| 89 | Daniel, head | February 1819, England | England | England |
+| 90 | Alvira C., wife | January 1833, New York | Connecticut (overwritten) | New York |
+| 91 | Rosetta C., daughter | August 1867, Iowa | England | New York |
+
+Both spouses report 48 years of marriage, suggesting about 1852. Rosetta’s maternal birthplace matches Alvira’s. Daniel’s immigration columns appear blank. The census supplies no English town or parental names. For a second check, look for this couple in Iowa with Rosetta about two in 1870. Albert Ball on line 79 also reports Iowa birth and parents from England and New York. His relationship remains open.
+
+The [Soundex reel](https://archive.org/details/soundex1900ok004/page/n1959/mode/1up) points to Bishop Township, Woods County, Oklahoma Territory, enumeration district 216, sheet 7, line 89. The card gives January 1833 for Alvira, while the Chester marker gives 1830. Retain both readings.
 
 ## Two Daniels, three households
 
 The [shared marker](https://www.okcemeteries.net/major/chester/balldasalc.htm) clearly reads Daniel S. (1819–1908) and Alvira C. (1830–1912). The [other monument](https://www.okcemeteries.net/major/chester/ballfcd.htm) identifies Florence as D. C. Ball’s wife. The cemetery index gives Daniel C. as 1851–1928. The index and photographs describe the same monuments, so they count as one line of evidence.
 
-Solid arrows below show the Woods parentage reported in the obituaries. Dotted arrows are leads. The proposed parents are excluded from the numbered pedigree.
+Solid arrows follow reported relationships. Dotted arrows show inferences. Census relationships are to the household head.
 
 ```mermaid
 flowchart TD
-A["Daniel S. Ball and Alvira C. Ball<br/>Chester marker"] -. working parent link .-> B["D. C. / Daniel Charles Ball<br/>1851–1928"]
-B -. working daughter link .-> R["P37 · Rosetta C. Ball Woods"]
+A["P44 · Daniel S. Ball"] -. possible son .-> B["D. C. / Daniel Charles Ball<br/>1851–1928"]
+A -->|daughter in 1900| R["P37 · Rosetta C. Ball Woods"]
+A ---|wife| V["P45 · Alvira C. Ball"]
+V -. probable mother .-> R
 B -. Gilbert genealogy .-> G["George A. Ball"]
 B -. Gilbert genealogy .-> E["Edward H. Ball"]
 R --> L["P42 · Lois Woods"]
@@ -27,7 +41,7 @@ B -. possible adopting uncle .-> L
 G -. possible caregiver .-> W
 E -. possible caregiver .-> T
 classDef default fill:#eef3fa,color:#172d48,stroke:#65809e
-style A fill:#fff3ce,color:#683d06,stroke:#b88730
+style A fill:#ddf4ef,color:#074b46,stroke:#21877d
 style R fill:#ddf4ef,color:#074b46,stroke:#21877d
 ```
 
@@ -54,4 +68,4 @@ Infant Thomas (P43) appears in the [complete sibling diagram](../Diagrams/Cheste
 2. **Reconstruct the siblings.** Look for Rosetta or Rosa aged about two in 1870 and twelve in 1880. Try Alvira, Elvira, Alvera and initials. Start with Sullivan County as a lead from Daniel Charles’s marriage, then check Iowa and Kansas. His movements cannot be assigned to Rosetta without evidence.
 3. **Verify Lois.** Check [1930 population schedules](https://www.familysearch.org/en/search/collection/1810731) in Aztec, San Juan County under both Woods and Ball. Compare the original relationship column with the compiled account. Check Daniel Charles’s 1928 estate separately.
 
-Searches of public indexes and newspaper text did not establish Alvira’s birth surname, either older adult’s birthplace, or a named census household containing Rosetta and this couple. The tree now carries the requested working hypothesis so research can continue upward from Daniel S. and Alvira C.
+Alvira’s birth surname and the names of Daniel’s parents remain open.

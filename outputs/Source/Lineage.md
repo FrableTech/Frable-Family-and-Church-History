@@ -162,7 +162,7 @@
 
 <a id="P37"></a>
 
-**P37 · Rosetta C. Ball Woods** 1867–1909. July 4 or 8 disputed. **Working hypothesis: daughter of D. C. / Daniel Charles Ball. This parent link remains unconfirmed.** [Ball branch](../Family-History/Ball.md). [Chester](../Family-History/Chester.md) · S102 S106 S107 S108
+**P37 · Rosetta C. Ball Woods** 1867–1909. Listed as daughter of P44. P45 is her probable mother. July 4 or 8 disputed. [Ball branch](../Family-History/Ball.md) · [Chester](../Family-History/Chester.md) · S102 S106 S107 S108 S121 S122
 
 <a id="P38"></a>
 
@@ -187,3 +187,11 @@
 <a id="P43"></a>
 
 **P43 · Thomas Woods** Parents P36 + P37. Infant, born and died March 23, 1909. [Chester](../Family-History/Chester.md) · S106 S107
+
+<a id="P44"></a>
+
+**P44 · Daniel S. Ball** February 1819, England. Both parents born in England according to [sheet 7B, line 89](Originals/Ball-1900-7B.jpg). [Bishop Township household](../Family-History/Ball.md) · S112 S121 S122
+
+<a id="P45"></a>
+
+**P45 · Alvira C. Ball** Born in New York. Wife of Daniel. The census index gives 1833 and the marker gives 1830. S112 S121 S122

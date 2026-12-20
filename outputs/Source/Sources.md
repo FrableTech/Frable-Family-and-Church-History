@@ -485,3 +485,11 @@
 <a id="S120"></a>
 
 **S120** · [1930 census collection, Aztec search lead](https://www.familysearch.org/en/search/collection/1810731) · [Ball comparison](../Family-History/Ball.md) · P42 research only
+
+<a id="S121"></a>
+
+**S121** · [1900 Oklahoma Soundex, T1066 roll 4, PDF page 1960](https://archive.org/details/soundex1900ok004/page/n1959/mode/1up) · [Card](Originals/Ball-Soundex-1900.png) · Index derived from S122.
+
+<a id="S122"></a>
+
+**S122** · [1900 census, T623 roll 1343, PDF page 101](https://archive.org/details/12thcensusofpopu1343unit/page/n100/mode/1up) · Woods County, Bishop Township, ED 216 · [Sheet 7B](Originals/Ball-1900-7B.jpg) · [Lines 89–91](Originals/Ball-1900-rows.png) · P44 P45 P37. Public federal census records.
