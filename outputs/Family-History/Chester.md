@@ -20,6 +20,12 @@ Both census entries report Illinois as the birthplace of Thomas, his father and 
 
 [Sheet 2A, household 26](../Source/Sources.md#S137) · [Read lines 10–15](../Source/Originals/Woods-1910-2A.jpg). Lois Woods, two, appears as niece of Daniel C. Ball, whose given name is overwritten. This supports the family connection described in Thomas’s obituary. The census cannot establish a legal adoption. Lois’s row lists Indiana for her father, conflicting with Thomas’s own entries.
 
+## Thomas H. Woods’s farm in Bishop Township
+
+The ownership columns give a way to follow Thomas himself. The [1900 row, line 49](../Source/Originals/Woods-1900-farm.jpg) for probable match Thomas H. Wood reads O, F, F, 167. He owned his farm home free of mortgage. The [1910 row, line 78](../Source/Originals/Woods-1910-farm.jpg) for Tom H. Woods reads O, M, F, 72. He owned a mortgaged farm home. The final numbers refer to farm schedules within each census. They cannot identify a land parcel. See the [1900 and 1910 instructions](../Source/Sources.md#S148).
+
+The rows do not establish whether he remained on one property. Search Thomas H., Tom H. and T. H. under both Wood and Woods in the [early grantee index](../Source/Sources.md#S150). Compare legal descriptions with any mortgage and later release, and look for a deed by heirs after August 27, 1916. A matching description could link the two census entries. A deed giving a previous residence could narrow the Illinois search. The [Major County clerk](../Source/Sources.md#S151) holds land records. The public online index begins in 1998. No deed or mortgage has been identified yet.
+
 ## Illinois households under review
 
 **Liverpool Township, Fulton County.** The strongest name and age match in the available transcriptions appears twice. In [1860, page 90](../Source/Sources.md#S138), Thomas H. Woods, two, lived with Henry Woods, 26, a broom maker, and Sarah Woods, 21. Both adults were born in Ohio. In [1870, page 168B](../Source/Sources.md#S139), Thomas H. Woods, eleven, lived with Henry, 36, an Ohio-born carpenter, and Mary, 27, born in Illinois. Franklin Woods, nine, and Flora and Laura Hill, nine and seven, were also in the household.

@@ -593,3 +593,23 @@
 <a id="S147"></a>
 
 **S147** · [Illinois Newspaper Project, Canton Daily Ledger and Daily Register, OCLC 11986563](https://www.library.illinois.edu/inp/results_full_public_wp.php?oclc=11986563) · Franklin Woods research only. No established connection to P36.
+
+<a id="S148"></a>
+
+**S148** · [1900 census instructions, ownership of home](https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1900/1900-instructions.html) · P36 research aid.
+
+<a id="S149"></a>
+
+**S149** · [1910 census instructions, columns 26–29](https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1910/1910-instructions.html) · P36 research aid.
+
+<a id="S150"></a>
+
+**S150** · [Major County land records guide, grantee index 1894–1908](https://ldsgenealogy.com/OK/Major-County-Land-Records.htm) · P36 research aid.
+
+<a id="S151"></a>
+
+**S151** · [Major County Clerk, land records custody](https://majorcountyok.org/county-clerk/) · P36 research aid.
+
+<a id="S152"></a>
+
+**S152** · [Major County electronic index coverage](https://okcountyrecords.com/search/major) · P36 research aid.
