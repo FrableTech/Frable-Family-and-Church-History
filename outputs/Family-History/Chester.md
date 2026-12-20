@@ -49,6 +49,10 @@ This comparison used the available USGenWeb indexes and transcriptions for parts
 
 The most useful next evidence would be a Liverpool record naming Thomas’s parents and a later residence, such as an estate distribution. The 1850 census named household members, so an Ohio town or sibling’s name would help distinguish families before looking at the earlier head-of-household returns.
 
+## A 1999 researcher lead for Henry and Sarah
+
+A [Roots Surname List update from October 1999](../Source/Sources.md#S159) pairs Henry Woods with Sarah under McKinley and gives an Illinois-to-Oklahoma research scope. The submitted date range is 1800–1875 and the researcher code is woodstr. The range does not establish individual birth or death dates. This predates the current research and may help locate earlier family research. It supplies no parents, Ohio county or record connecting Thomas to the couple. No contact identity has been verified and no outreach has been made.
+
 ## Franklin Woods and the search for a brother in Oklahoma
 
 The [1870 Liverpool household](../Source/Sources.md#S139) places Franklin, nine, beside Thomas H., eleven. Their relationship and the identification of Thomas with the Oklahoma farmer are both open. No obituary located so far establishes either link.
