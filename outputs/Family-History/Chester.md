@@ -32,6 +32,16 @@ The [Fulton marriage index](../Source/Sources.md#S140) lists Henry Woods with Sa
 
 This comparison used the available USGenWeb indexes and transcriptions for parts of 23 Illinois counties across the two years. Coverage varies by year and township. The original Illinois images have not been checked. No parents have been assigned to Thomas.
 
+## Franklin Woods and the search for a brother in Oklahoma
+
+The [1870 Liverpool household](../Source/Sources.md#S139) places Franklin, nine, beside Thomas H., eleven. Their relationship and the identification of Thomas with the Oklahoma farmer are both open. No obituary located so far establishes either link.
+
+**Franklin R. Woods.** The [Fulton County marriage index](../Source/Sources.md#S140) pairs him with Christina I. Brown on October 6, 1880 (E, p. 123, no. 254). A [Brown family biography](../Source/Sources.md#S144) confirms Christina Isabelle married Franklin Woods. Neither identifies his parents. Check the original marriage application for age, birthplace and parents before following this couple.
+
+**Frank Woods of Banner.** The [Abraham Lincoln Presidential Library index](../Source/Sources.md#S145) points to the Canton Daily Ledger, November 21, 1942, page 2, column 1. Only the index entry was read. The [county death index](../Source/Sources.md#S146) lists Frank Woods at Banner on November 20, aged 68, certificate 0000198. If these entries refer to one man, he was born around 1874, too late for the 1870 household. [Microfilm holdings](../Source/Sources.md#S147) include the issue.
+
+**Another name to distinguish.** Franklin Cornelius Woods died in Avon on August 31, 1933 (S146, certificate 0290182). The index gives no age. No evidence yet ties him to Liverpool. A notice published after Thomas died in 1916 might omit a deceased brother.
+
 ## Where the children went
 
 Thomas died August 27, 1916 at E. H. Ball’s home in Fairbanks. Raymond had been four when Rosetta died and was eleven when he lost Thomas. Solid arrows indicate parentage. Dotted arrows show arrangements reported by 1916. Only Lois is described as adopted.

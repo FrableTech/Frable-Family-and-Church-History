@@ -577,3 +577,19 @@
 <a id="S143"></a>
 
 **S143** · [1860 Peoria, p. 170, family 1416, Richard Woods](https://www.us-census.org/pub/usgenweb/census/il/peoria/1860/pg00165.txt) · P36 candidate comparison only.
+
+<a id="S144"></a>
+
+**S144** · [Brown family biography, Portrait and Biographical Album of Fulton County, 1890, pp. 351–352](https://genealogytrails.com/ill/fulton/biosB4.html) · Franklin Woods research only. No established connection to P36.
+
+<a id="S145"></a>
+
+**S145** · [Abraham Lincoln Presidential Library obituary index, Frank Woods, Canton, November 21, 1942, p. 2 col. 1](https://presidentlincoln.illinois.gov/learn/scholars-researchers/library-collections/newspapers-on-microfilm/obituary-index?lastname=Woods&sz=100&pg=0) · Franklin Woods research only. No established connection to P36.
+
+<a id="S146"></a>
+
+**S146** · [Fulton County death index 1916–1950, Frank and Franklin Cornelius Woods](https://genealogytrails.com/ill/fulton/Deaths1916-1950-w.html) · Franklin Woods research only. No established connection to P36.
+
+<a id="S147"></a>
+
+**S147** · [Illinois Newspaper Project, Canton Daily Ledger and Daily Register, OCLC 11986563](https://www.library.illinois.edu/inp/results_full_public_wp.php?oclc=11986563) · Franklin Woods research only. No established connection to P36.
