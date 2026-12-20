@@ -613,3 +613,27 @@
 <a id="S152"></a>
 
 **S152** · [Major County electronic index coverage](https://okcountyrecords.com/search/major) · P36 research aid.
+
+<a id="S153"></a>
+
+**S153** · [S-K Publications, 1850 Fulton County surname index, McKinley and Wood(s)](https://www.skcensus.com/1850-census-index-fulton-county-illinois/) · P36 candidate research only.
+
+<a id="S154"></a>
+
+**S154** · [1850 Liverpool, Fulton County, Illinois, p. 339A, McKinley household](https://archive.org/details/7thcensus0112unit/page/n82/mode/1up) · P36 candidate research only.
+
+<a id="S155"></a>
+
+**S155** · [Josephine Augusta McKinley, FamilySearch compiled profile, LWX6-VQ3](https://ancestors.familysearch.org/en/LWX6-VQ3/josephine-augusta-mckinley-1845-1905) · P36 candidate research only.
+
+<a id="S156"></a>
+
+**S156** · [1850 Fulton County, Illinois, p. 142B, William McKinley household](https://archive.org/details/7thcensus0111unit/page/n487/mode/1up) · P36 candidate research only.
+
+<a id="S157"></a>
+
+**S157** · [1870 census instructions, age on June 1](https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1870/1870-instructions.html) · P36 candidate research only.
+
+<a id="S158"></a>
+
+**S158** · [1860 census instructions, age on June 1](https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1860/1860-instructions.html) · P36 candidate research only.

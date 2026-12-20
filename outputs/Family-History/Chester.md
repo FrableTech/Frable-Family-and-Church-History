@@ -36,7 +36,18 @@ The [Fulton marriage index](../Source/Sources.md#S140) lists Henry Woods with Sa
 
 **Other candidates.** John and Elizabeth, both born in Tennessee, appear with Thomas in Montgomery County in [1860](../Source/Sources.md#S141) and [1870](../Source/Sources.md#S142). His ages of three and thirteen run about two years older than expected. In [Peoria in 1860](../Source/Sources.md#S143), Thomas, three, lived with Irish-born Richard and Bridget Woods. Neither household fits the later birthplace reports.
 
-This comparison used the available USGenWeb indexes and transcriptions for parts of 23 Illinois counties across the two years. Coverage varies by year and township. The original Illinois images have not been checked. No parents have been assigned to Thomas.
+This comparison used the available USGenWeb indexes and transcriptions for parts of 23 Illinois counties across the two years. Coverage varies by year and township. The 1860 and 1870 household readings come from transcriptions. No parents have been assigned to Thomas.
+
+## Was the eleven-year-old Thomas our Thomas?
+
+**Working hypothesis only.** The [1870 transcription](../Source/Sources.md#S139) places Thomas H. Woods on page 168B, line 24, dwelling 30, family 32. A boy born June 9, 1858 was eleven on June 1, 1870. He would have been one on June 1, 1860. The age of two in Liverpool in 1860 is a small discrepancy. Neither schedule states a relationship to Henry or gives Thomas’s exact birthday. Matching Henry’s name, Ohio birthplace and ten-year age progression makes the two Liverpool households a plausible match to each other. The connection to Oklahoma still needs a record spanning the move.
+
+### The Ohio leads
+
+- **Henry Woods.** The Liverpool adult’s reported ages imply a birth around 1833–34. The 1860 index also lists a different Henry Woods, a 65-year-old New York-born wagon maker on [page 81](../Source/Sources.md#S138). A shared township does not establish kinship. No Ohio county or parental household is established for the younger Henry.
+- **Sarah E. McKinley.** If the 1857 bride was the Sarah aged 21 in 1860, look for an Ohio-born girl about eleven in 1850. The [Fulton surname index](../Source/Sources.md#S153) led to two potentially confusing entries. [Liverpool, page 339A](../Source/Originals/Woods-research-McKinley-1850.jpg) has Sarah **A.** with William H. McKinley, Josephine and Jane. A [compiled profile of Josephine](../Source/Sources.md#S155) identifies her mother as Sara Ann Elrod. On [page 142B](../Source/Sources.md#S156), a different Sarah, eleven, appears in William McKinley’s household with Illinois recorded as her birthplace. Neither entry securely identifies the 1857 bride.
+
+The most useful next evidence would be a Liverpool record naming Thomas’s parents and a later residence, such as an estate distribution. The 1850 census named household members, so an Ohio town or sibling’s name would help distinguish families before looking at the earlier head-of-household returns.
 
 ## Franklin Woods and the search for a brother in Oklahoma
 
