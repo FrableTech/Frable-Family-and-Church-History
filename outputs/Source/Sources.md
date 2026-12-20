@@ -349,3 +349,19 @@
 <a id="S086"></a>
 
 **S086** · [B. Bryan biography](https://bfchistory.org/biographies/b-bryan-musselman/) · [C02](../Church-History/History.md#C02) · [P23](Lineage.md#P23)
+
+<a id="S087"></a>
+
+**S087** · [Life and letters of John Philip Boehm, ch. III, Laurel arrival notice](https://upload.wikimedia.org/wikipedia/commons/2/2a/Life_and_letters_of_the_Rev._John_Philip_Boehm%2C_founder_of_the_Reformed_church_in_Pennsylvania%2C_1683-1749_%28IA_cu31924029475245%29.pdf#page=56) · [F01 ship investigation](../Family-History/Laurel.md) · P07 search only
+
+<a id="S088"></a>
+
+**S088** · [Pennsylvania State Archives, Philadelphia passenger lists](https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/ships-passenger-lists) · [F01 ship investigation](../Family-History/Laurel.md) · P07 search only
+
+<a id="S089"></a>
+
+**S089** · [UK National Archives, merchant port books, E 190](https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-trade-records-port-books-1565-1799/) · [F01 ship investigation](../Family-History/Laurel.md) · P07 search only
+
+<a id="S090"></a>
+
+**S090** · [Library of Congress, American Weekly Mercury holdings](https://wwws.loc.gov/rr/news/18th/546.html) · [F01 ship investigation](../Family-History/Laurel.md) · P07 search only
