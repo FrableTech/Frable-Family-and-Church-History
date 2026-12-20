@@ -641,3 +641,15 @@
 <a id="S159"></a>
 
 **S159** · [1999 surname researcher entry, Henry Woods and Sarah](https://groups.google.com/g/alt.genealogy/c/v4tt6nlDD0o) · Research lead only.
+
+<a id="S160"></a>
+
+**S160** · [Darke County biography, Samuel M. Woods](https://newhorizonsgenealogicalservices.com/ohio-genealogy/darke-county/wayne_ohio_biographical_sketches.htm) · Unconnected Darke County comparison.
+
+<a id="S161"></a>
+
+**S161** · [The Men from Wengen and Americas Agony, PDF pp. 304–305, Woods family](https://fetzerlibrary.edgarcayce.org/uploads/pdf/1570385497_The_Men_from_Wengen_and_Americas_Agony.pdf#page=304) · Unconnected Darke County comparison.
+
+<a id="S162"></a>
+
+**S162** · [Michigan Messenger, August 1998, p. 13, Henry Josephus Woods](https://suvcwmi.net/messenger/1998/V7_N1.pdf#page=13) · Unconnected Darke County comparison.

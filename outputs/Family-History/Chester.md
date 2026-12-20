@@ -53,6 +53,14 @@ The most useful next evidence would be a Liverpool record naming Thomas’s pare
 
 A [Roots Surname List update from October 1999](../Source/Sources.md#S159) pairs Henry Woods with Sarah under McKinley and gives an Illinois-to-Oklahoma research scope. The submitted date range is 1800–1875 and the researcher code is woodstr. The range does not establish individual birth or death dates. This predates the current research and may help locate earlier family research. It supplies no parents, Ohio county or record connecting Thomas to the couple. No contact identity has been verified and no outreach has been made.
 
+## Darke County Woods family under comparison
+
+[Samuel’s county biography](../Source/Sources.md#S160) identifies his parents as Henry and Jane. Their route ran through Hamilton and Preble counties to Darke County. Henry died in 1853 and Jane in 1841.
+
+[The Men from Wengen and America’s Agony](../Source/Sources.md#S161), PDF pp. 304–305, names Henry Josephus as Samuel’s brother. It gives his birth as June 7, 1827, marriage to Hannah Rock on July 4, 1847, later marriage to Eliza Jane Bushman in 1886, and death in Celina on June 7, 1899. This is a compiled account, not a reviewed vital record.
+
+A [descendant’s military account](../Source/Sources.md#S162) reports enlistment in the 88th Ohio Infantry in October 1862 at age 40, implying a birth around 1822. Resolve the five-year birth discrepancy from original service and census records. Both estimates are earlier than the Liverpool Henry’s implied birth around 1834. Neither account connects him to Thomas or Sarah McKinley. “Jr.” has not been established as his recorded suffix.
+
 ## Franklin Woods and the search for a brother in Oklahoma
 
 The [1870 Liverpool household](../Source/Sources.md#S139) places Franklin, nine, beside Thomas H., eleven. Their relationship and the identification of Thomas with the Oklahoma farmer are both open. No obituary located so far establishes either link.
