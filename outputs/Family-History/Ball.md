@@ -2,7 +2,7 @@
 
 [Woods family](Chester.md) · [Diagram](../Diagrams/Ball.svg) · [Evidence register](../Source/Sources.md#S112)
 
-**Finding.** The evidence is strongest for identifying D. C. Ball as Daniel Charles Ball. It weakens one generation earlier. No record reviewed names Rosetta as a daughter of Daniel S. and Alvira C. Ball. They remain candidates for the narrator’s third-great-grandparents. **This is an open connection in the master lineage.**
+**Working hypothesis.** For continuing the tree, treat D. C. Ball as Daniel Charles Ball and place Rosetta C. Ball as his daughter. Treat Daniel S. Ball and Alvira C. Ball as the proposed parents of D. C. This is a research hypothesis, not a confirmed relationship. Keep the original evidence gap visible until a record names Rosetta or identifies D. C.’s parents.
 
 ## Continue upward from the open connection
 
@@ -16,8 +16,8 @@ Solid arrows below show the Woods parentage reported in the obituaries. Dotted a
 
 ```mermaid
 flowchart TD
-A["Daniel S. Ball and Alvira C. Ball<br/>Chester marker"] -. initial conflict .-> B["Daniel Charles Ball<br/>1851–1928"]
-A -. parents unproved .-> R["P37 · Rosetta C. Ball Woods"]
+A["Daniel S. Ball and Alvira C. Ball<br/>Chester marker"] -. working parent link .-> B["D. C. / Daniel Charles Ball<br/>1851–1928"]
+B -. working daughter link .-> R["P37 · Rosetta C. Ball Woods"]
 B -. Gilbert genealogy .-> G["George A. Ball"]
 B -. Gilbert genealogy .-> E["Edward H. Ball"]
 R --> L["P42 · Lois Woods"]
@@ -54,4 +54,4 @@ Infant Thomas (P43) appears in the [complete sibling diagram](../Diagrams/Cheste
 2. **Reconstruct the siblings.** Look for Rosetta or Rosa aged about two in 1870 and twelve in 1880. Try Alvira, Elvira, Alvera and initials. Start with Sullivan County as a lead from Daniel Charles’s marriage, then check Iowa and Kansas. His movements cannot be assigned to Rosetta without evidence.
 3. **Verify Lois.** Check [1930 population schedules](https://www.familysearch.org/en/search/collection/1810731) in Aztec, San Juan County under both Woods and Ball. Compare the original relationship column with the compiled account. Check Daniel Charles’s 1928 estate separately.
 
-Searches of public indexes and newspaper text did not establish Alvira’s birth surname, either older adult’s birthplace, or a named census household containing Rosetta and this couple.
+Searches of public indexes and newspaper text did not establish Alvira’s birth surname, either older adult’s birthplace, or a named census household containing Rosetta and this couple. The tree now carries the requested working hypothesis so research can continue upward from Daniel S. and Alvira C.
