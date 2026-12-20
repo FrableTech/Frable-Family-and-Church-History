@@ -74,6 +74,10 @@ The [S014](../Source/Sources.md#S014) [1975 minutes](https://bfchistory.org/conf
 
 **2026 • A ministry built around people’s skills.** [S034](../Source/Sources.md#S034) [Karen Willoughby’s January 7 profile](https://www.baptistpress.com/resource-library/news/hawaii-church-makes-an-impact-in-a-strategic-location/) follows Kona members into Japanese flower arranging, diving and Bible distribution. Read it alongside Brian’s [S042](../Source/Sources.md#S042) [2025 third-quarter report](https://www.hpbaptist.net/2025-third-quarter-report-from-hpbc-executive-board-2/) on education and leadership development. In one source he talks about mentoring three young men. In the other, he describes training opportunities across the Pacific.
 
+## Oklahoma · Ruby Riley Woods and the Fairview congregation
+
+Ruby (P33) taught adults at Central Christian Church in Fairview and helped with bereavement care. In nearby Woodward, Kennith and Vicki married at First Christian Church in 1967. Their son-in-law Brian Frable was listed as officiant for Kennith’s 2025 graveside service. [Family account and notices](../Family-History/Woods.md) · [S101](../Source/Sources.md#S101) · [S103](../Source/Sources.md#S103)
+
 ## Where to recover original material
 
 **First request • [S044](../Source/Sources.md#S044) [BFC Historical Society](https://bfchistory.org/contact-us/)**  Society@BFCHistory.org. The [S045](../Source/Sources.md#S045) [archive in Whitehall](https://bfchistory.org/society/our-archives/) accepts research visits by arrangement. Ask for ministerial files, candidate testimonies, ordination programs, Fellowship News, photographs, Victory Valley Camp material and uncataloged tapes. Search Arthur, Art, A. H., Frable Jr., and the R. and E. variants alongside town names.

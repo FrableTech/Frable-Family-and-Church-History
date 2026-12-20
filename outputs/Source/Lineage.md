@@ -125,3 +125,53 @@
 ## Family testimony • S000
 
 **Family confirmation, December 20, 2026.** Arthur H. Frable was the father of Arthur H. Frable Jr., the Harleysville pastor. Arthur H. Frable Jr. was the father of Brian D. Frable. The [S004](../Source/Sources.md#S004) [1978 conference roll](https://bfchistory.org/conference/minutes-of-conference/1978-annual-conference-minutes/) distinguishes Junior at Harleysville from Senior at Scranton. For records without a suffix, use the congregation, date and role to identify the correct man. The family supplied the middle names Harold for Junior and David for Brian. Verify their full forms against family papers before publication.
+
+## Maternal family · [Oklahoma](../Family-History/Woods.md)
+
+<a id="P29"></a>
+
+**P29 · Amanda Woods Frable**  Parents P30 + P31. Married Brian David Frable (P16). [S100](Sources.md#S100) · [S101](Sources.md#S101) · [S033](Sources.md#S033)
+
+<a id="P30"></a>
+
+**P30 · Kennith Glen Woods**  Parents P32 + P33. 1947–2025. Also called Kenny. Family spelling Kenneth. [S100](Sources.md#S100) · [S101](Sources.md#S101) · [S102](Sources.md#S102)
+
+<a id="P31"></a>
+
+**P31 · Vicki Corbett Woods**  Parents P34 + P35. Married Kennith in Woodward on August 19, 1967. Parent roles from family notices. [S100](Sources.md#S100) · [S101](Sources.md#S101) · [S104](Sources.md#S104)
+
+<a id="P32"></a>
+
+**P32 · Raymond Willard Woods**  Parents P36 + P37. 1905–2001. Married Ruby January 12, 1934 in Fairview. [S101](Sources.md#S101) · [S102](Sources.md#S102) · [S103](Sources.md#S103)
+
+<a id="P33"></a>
+
+**P33 · Ruby Leota Riley Woods**  Parents P38 + P39. 1913–2015. Twin of Ruth Leola. Death day disputed. [S101](Sources.md#S101) · [S102](Sources.md#S102) · [S103](Sources.md#S103)
+
+<a id="P34"></a>
+
+**P34 · George Corbett**  Named as Kennith’s father-in-law. Biological parentage not checked. [S101](Sources.md#S101) · [S104](Sources.md#S104)
+
+<a id="P35"></a>
+
+**P35 · Geraldine Lightfoot Corbett**  Named as Kennith’s mother-in-law. Lightfoot from Betty’s obituary. [S101](Sources.md#S101) · [S104](Sources.md#S104)
+
+<a id="P36"></a>
+
+**P36 · Thomas Henry Woods**  Father named in Raymond’s obituary. [S102](Sources.md#S102)
+
+<a id="P37"></a>
+
+**P37 · Rosetta Ball Woods**  Mother named in Raymond’s obituary. [S102](Sources.md#S102)
+
+<a id="P38"></a>
+
+**P38 · Ross Ray Riley**  Father named in Ruby’s obituary. [S103](Sources.md#S103)
+
+<a id="P39"></a>
+
+**P39 · Maude Alice Ling Riley**  Mother named in Ruby’s obituary. [S103](Sources.md#S103) · [S105](Sources.md#S105)
+
+<a id="P40"></a>
+
+**P40 · Family narrator**  Parents P29 + P16. Child of Amanda and Brian. Personal name omitted. [S100](Sources.md#S100)

@@ -6,12 +6,12 @@ Research snapshot • 20 December 2026
 
 [Project index](README.md) · [Lineage](Source/Lineage.md) · [Sources](Source/Sources.md) · [Family](Family-History/History.md) · [Church](Church-History/History.md) · [Teachings](Church-History/Teachings.md)
 
-Start with P16, Brian Frable. Follow P15 through the Thomann and Musselman line or P18 to the Frables. P01–P07 are a proposed line. P17 is the Scranton delegate and P18 the Harleysville minister.
+Start with [P40](Source/Lineage.md#P40). Follow Amanda (P29) into the [Oklahoma maternal family](Family-History/Woods.md) or Brian (P16) into the [paternal tree](Diagrams/Family.md). Follow P15 through the Thomann and Musselman line or P18 to the Frables. P01–P07 are a proposed line. P17 is the Scranton delegate and P18 the Harleysville minister.
 
 ## Indexes
 
-- [28 people](Source/People.csv) and their selected parent relationships
-- [100 citations and leads](Source/Citations.csv), including family testimony S000. F01–F04 and C01–C04 identify narrative sections. A single publication may have multiple page references.
+- [40 people](Source/People.csv) and their selected parent relationships
+- [106 citations and leads](Source/Citations.csv), including family testimony S000. F01–F05 and C01–C04 identify narrative sections. A single publication may have multiple page references.
 - [70 monthly directory links](Source/Kona-Media.csv) identified by K plus year and month
 - [Recording accession template](Source/Recordings.csv)
 
