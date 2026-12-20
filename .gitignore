@@ -1,0 +1,13 @@
+work/
+.DS_Store
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.cer
+*.mobileprovision
+node_modules/
+__pycache__/
+.venv/
+build/

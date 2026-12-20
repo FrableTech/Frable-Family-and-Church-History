@@ -1,0 +1,351 @@
+# Source | Shared citation register
+
+[Project index](../README.md) · [Lineage](../Source/Lineage.md) · [Sources](../Source/Sources.md) · [Family](../Family-History/History.md) · [Church](../Church-History/History.md) · [Teachings](../Church-History/Teachings.md)
+
+<a id="S000"></a>
+
+**S000** · Family testimony from Josh, 20 December 2026 · [P16](Lineage.md#P16) [P17](Lineage.md#P17) [P18](Lineage.md#P18)
+
+<a id="S001"></a>
+
+**S001** · [Pauline’s recollection in the BFC newsletter](https://bfchistory.org/society-newsletters/1905-conference-remembering-t-d-gehret-missionary-james-bigley-gospel-herald-bob-smock-camping-ministry-society-newsletter/) · [F01](../Family-History/History.md#F01) [F02](../Family-History/History.md#F02) [C02](../Church-History/History.md#C02) · [P10](Lineage.md#P10) [P11](Lineage.md#P11) [P12](Lineage.md#P12) [P13](Lineage.md#P13) [P14](Lineage.md#P14) [P15](Lineage.md#P15) [P16](Lineage.md#P16) [P19](Lineage.md#P19) [P21](Lineage.md#P21) [P22](Lineage.md#P22) [P27](Lineage.md#P27)
+
+<a id="S002"></a>
+
+**S002** · [LeRoy Wilcox, Christian Musselman family](https://bfchistory.org/society-newsletters/happy-150th-birthday-bfc-the-christian-musselman-family-holiness-movement-connections-sunday-school-work-teach-the-children-society-newsletter/) · [F01](../Family-History/History.md#F01) [F02](../Family-History/History.md#F02) [C02](../Church-History/History.md#C02) · [P01](Lineage.md#P01) [P02](Lineage.md#P02) [P03](Lineage.md#P03) [P04](Lineage.md#P04) [P05](Lineage.md#P05) [P06](Lineage.md#P06) [P07](Lineage.md#P07) [P08](Lineage.md#P08) [P09](Lineage.md#P09) [P10](Lineage.md#P10) [P11](Lineage.md#P11) [P12](Lineage.md#P12) [P13](Lineage.md#P13) [P14](Lineage.md#P14) [P15](Lineage.md#P15) [P21](Lineage.md#P21) [P28](Lineage.md#P28)
+
+<a id="S003"></a>
+
+**S003** · [2025 BFC yearbook, David A. Thomann, p. xxv](https://bfchistory.org/wp-content/uploads/2026/09/2025-Yearbook-digital-no-directories.pdf#page=25) · [F02](../Family-History/History.md#F02) [Media](../Church-History/Teachings.md) · [P15](Lineage.md#P15) [P16](Lineage.md#P16) [P20](Lineage.md#P20) [P27](Lineage.md#P27)
+
+<a id="S004"></a>
+
+**S004** · [1978 BFC roll and committees](https://bfchistory.org/conference/minutes-of-conference/1978-annual-conference-minutes/) · [F03](../Family-History/History.md#F03) [C03](../Church-History/History.md#C03) · [P17](Lineage.md#P17) [P18](Lineage.md#P18)
+
+<a id="S005"></a>
+
+**S005** · [BFC pastoral assignments](https://bfchistory.org/conference/statistics/pastoral-assignments/) · [C03](../Church-History/History.md#C03) · [P18](Lineage.md#P18)
+
+<a id="S006"></a>
+
+**S006** · [1968 BFC candidates](https://bfchistory.org/conference/minutes-of-conference/1968-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S007"></a>
+
+**S007** · [1969 BFC probationers](https://bfchistory.org/conference/minutes-of-conference/1969-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S008"></a>
+
+**S008** · [Lehighton church history, pastor 20](https://bfchistory.org/local-church-history/lehighton-peace-in-the-valley/) · [C03](../Church-History/History.md#C03)
+
+<a id="S009"></a>
+
+**S009** · [1970 BFC minutes, October 13](https://bfchistory.org/conference/minutes-of-conference/1970-annual-conference-minutes/) · [C03](../Church-History/History.md#C03) [Media](../Church-History/Teachings.md)
+
+<a id="S010"></a>
+
+**S010** · [1971 BFC ordination resolution](https://bfchistory.org/conference/minutes-of-conference/1971-annual-conference-minutes/) · [C03](../Church-History/History.md#C03) [Media](../Church-History/Teachings.md)
+
+<a id="S011"></a>
+
+**S011** · [1972 BFC roll and camp board](https://bfchistory.org/conference/minutes-of-conference/1972-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S012"></a>
+
+**S012** · [1973 BFC roll and salary appeal](https://bfchistory.org/conference/minutes-of-conference/1973-annual-conference-minutes/) · [C03](../Church-History/History.md#C03) [Media](../Church-History/Teachings.md) · [P19](Lineage.md#P19)
+
+<a id="S013"></a>
+
+**S013** · [1974 BFC roll, initial variant](https://bfchistory.org/conference/minutes-of-conference/1974-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S014"></a>
+
+**S014** · [1975 BFC roll, Junior and Senior](https://bfchistory.org/conference/minutes-of-conference/1975-annual-conference-minutes/) · [C03](../Church-History/History.md#C03) · [P17](Lineage.md#P17)
+
+<a id="S015"></a>
+
+**S015** · [1976 BFC Harleysville and communications](https://bfchistory.org/conference/minutes-of-conference/1976-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S016"></a>
+
+**S016** · [1977 BFC Harleysville](https://bfchistory.org/conference/minutes-of-conference/1977-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S017"></a>
+
+**S017** · [1979 BFC status](https://bfchistory.org/conference/minutes-of-conference/1979-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S018"></a>
+
+**S018** · [1980 BFC status](https://bfchistory.org/conference/minutes-of-conference/1980-annual-conference-minutes/) · [C03](../Church-History/History.md#C03)
+
+<a id="S019"></a>
+
+**S019** · [1994 credentials report](https://bfchistory.org/conference/reports-to-conference/1994-report-of-the-credentials-committee/) · [C03](../Church-History/History.md#C03)
+
+<a id="S020"></a>
+
+**S020** · [2001 credentials report](https://bfchistory.org/conference/reports-to-conference/2001-report-of-credentials-committee/) · [C03](../Church-History/History.md#C03)
+
+<a id="S021"></a>
+
+**S021** · [2010 credentials report](https://bfchistory.org/conference/reports-to-conference/2010-report-of-credentials/) · [C03](../Church-History/History.md#C03)
+
+<a id="S022"></a>
+
+**S022** · [Kansas biography, identity pending](https://ipsr.unit.ku.edu/conferen/kepc14/Arthur_Frable_bio.pdf) · [F03](../Family-History/History.md#F03) · [P18](Lineage.md#P18)
+
+<a id="S023"></a>
+
+**S023** · [Kona pastoral biography](https://www.konabaptist.church/senior-pastor) · [C04](../Church-History/History.md#C04) · [P16](Lineage.md#P16)
+
+<a id="S024"></a>
+
+**S024** · [1999 conference pages](https://bfchistory.org/conference/minutes-of-conference/1999-annual-conference-minutes/) · [C04](../Church-History/History.md#C04)
+
+<a id="S025"></a>
+
+**S025** · [2000 Pinebrook worship and sound](https://bfchistory.org/conference/minutes-of-conference/2000-annual-conference-minutes/) · [C04](../Church-History/History.md#C04)
+
+<a id="S026"></a>
+
+**S026** · [2001 conference audiovisual work](https://bfchistory.org/conference/minutes-of-conference/2001-annual-conference-minutes/) · [C04](../Church-History/History.md#C04)
+
+<a id="S027"></a>
+
+**S027** · [2005 Oklahoma annual p. 85](https://cdn.oklahomabaptists.org/Files/annuals/2005.pdf#page=85) · [C04](../Church-History/History.md#C04)
+
+<a id="S028"></a>
+
+**S028** · [2006 Oklahoma credentials p. 78](https://cdn.oklahomabaptists.org/Files/annuals/2006.pdf#page=78) · [C04](../Church-History/History.md#C04)
+
+<a id="S029"></a>
+
+**S029** · [2007 Oklahoma directory p. 344](https://cdn.oklahomabaptists.org/Files/annuals/2007.pdf#page=345) · [C04](../Church-History/History.md#C04)
+
+<a id="S030"></a>
+
+**S030** · [Kliewer service notice](https://www.okcemeteries.net/major/glenwood/kliewerbid.htm) · [C04](../Church-History/History.md#C04)
+
+<a id="S031"></a>
+
+**S031** · [Krause service notice](https://obituaries.enidnews.com/obituary/harvey-krause-746605342) · [C04](../Church-History/History.md#C04)
+
+<a id="S032"></a>
+
+**S032** · [Coppock service notice](https://obituaries.enidnews.com/obituary/alice-coppock-746609282) · [C04](../Church-History/History.md#C04)
+
+<a id="S033"></a>
+
+**S033** · [2019 Pacific Connector welcome and photo](https://www.hpbaptist.net/wp-content/uploads/2020/08/PacCon2019-SepOct.pdf#page=9) · [F04](../Family-History/History.md#F04) [C04](../Church-History/History.md#C04) · [P16](Lineage.md#P16)
+
+<a id="S034"></a>
+
+**S034** · [Willoughby, Baptist Press interview](https://www.baptistpress.com/resource-library/news/hawaii-church-makes-an-impact-in-a-strategic-location/) · [F04](../Family-History/History.md#F04) [C04](../Church-History/History.md#C04) [Media](../Church-History/Teachings.md)
+
+<a id="S035"></a>
+
+**S035** · [2020 convention program](https://www.hpbaptist.net/wp-content/uploads/2020/10/2020-Book-of-Reports.pdf#page=3) · [C04](../Church-History/History.md#C04)
+
+<a id="S036"></a>
+
+**S036** · [Suffolk pastor’s 2022 account](https://www.fbcsuffolk.org/blog/post/pastor-post---june-8-2022) · [C04](../Church-History/History.md#C04)
+
+<a id="S037"></a>
+
+**S037** · [2023 search chair report](https://www.hpbaptist.net/search-committee-updates/) · [C04](../Church-History/History.md#C04)
+
+<a id="S038"></a>
+
+**S038** · [2023 election and charge](https://www.baptistpress.com/resource-library/news/hawaii-pacific-baptists-meeting-a-welcome-respite-after-tragedies/) · [C04](../Church-History/History.md#C04) [Media](../Church-History/Teachings.md)
+
+<a id="S039"></a>
+
+**S039** · [2024 election and photograph](https://www.hpbaptist.net/annualmeeting2024/) · [C04](../Church-History/History.md#C04)
+
+<a id="S040"></a>
+
+**S040** · [2025 convention recap](https://www.hpbaptist.net/2025-annual-meeting-recap/) · [C04](../Church-History/History.md#C04) [Media](../Church-History/Teachings.md)
+
+<a id="S041"></a>
+
+**S041** · [2025 BFC yearbook, p. xxvi](https://bfchistory.org/wp-content/uploads/2026/09/2025-Yearbook-digital-no-directories.pdf#page=26) · [F04](../Family-History/History.md#F04) [C04](../Church-History/History.md#C04) · [P16](Lineage.md#P16) [P20](Lineage.md#P20)
+
+<a id="S042"></a>
+
+**S042** · [2025 Q3 report](https://www.hpbaptist.net/2025-third-quarter-report-from-hpbc-executive-board-2/) · [C04](../Church-History/History.md#C04) [Media](../Church-History/Teachings.md)
+
+<a id="S043"></a>
+
+**S043** · [2025 Q2 report](https://www.hpbaptist.net/2025-second-quarter-report-from-hpbc-executive-board/) · [F04](../Family-History/History.md#F04) [Media](../Church-History/Teachings.md)
+
+<a id="S044"></a>
+
+**S044** · [BFC Historical Society contact](https://bfchistory.org/contact-us/) · [C04](../Church-History/History.md#C04)
+
+<a id="S045"></a>
+
+**S045** · [Whitehall archives](https://bfchistory.org/society/our-archives/) · [C04](../Church-History/History.md#C04)
+
+<a id="S046"></a>
+
+**S046** · [Salem, Lehighton](https://salembfc.org/) · [C04](../Church-History/History.md#C04)
+
+<a id="S047"></a>
+
+**S047** · [Trinity, Blandon](https://trinitybfc.org/contact-us/) · [C04](../Church-History/History.md#C04)
+
+<a id="S048"></a>
+
+**S048** · [Faith, Harleysville](https://faithbfc.org/contact2/) · [C04](../Church-History/History.md#C04)
+
+<a id="S049"></a>
+
+**S049** · [Faith, Lancaster](https://www.faithbfc.com/contact) · [C04](../Church-History/History.md#C04) [Media](../Church-History/Teachings.md)
+
+<a id="S050"></a>
+
+**S050** · [Kona media](https://www.konabaptist.church/media) · [C04](../Church-History/History.md#C04) [Media](../Church-History/Teachings.md)
+
+<a id="S051"></a>
+
+**S051** · [Excluded Fort Collins namesake](https://theoasisfortcollins.com/author/brianfrable/) · [C04](../Church-History/History.md#C04)
+
+<a id="S052"></a>
+
+**S052** · [2025 presidential session](https://vimeo.com/1144691505) · [Media](../Church-History/Teachings.md)
+
+<a id="S053"></a>
+
+**S053** · [2025 personal invitation](https://vimeo.com/1088258709) · [Media](../Church-History/Teachings.md)
+
+<a id="S054"></a>
+
+**S054** · [2025 meeting preview](https://vimeo.com/1136684525) · [Media](../Church-History/Teachings.md)
+
+<a id="S055"></a>
+
+**S055** · [Craig Webb introduction](https://vimeo.com/856088767) · [Media](../Church-History/Teachings.md)
+
+<a id="S056"></a>
+
+**S056** · [Kona March 9 listing](https://vimeo.com/1061848772) · [Media](../Church-History/Teachings.md)
+
+<a id="S057"></a>
+
+**S057** · [Kona undated service](https://vimeo.com/1232832460) · [Media](../Church-History/Teachings.md)
+
+<a id="S058"></a>
+
+**S058** · [Kona monthly directory](https://konabaptist.church/video-archive) · [Media](../Church-History/Teachings.md)
+
+<a id="S059"></a>
+
+**S059** · [2024 Q1 report](https://www.hpbaptist.net/12q2024-updates/) · [Media](../Church-History/Teachings.md)
+
+<a id="S060"></a>
+
+**S060** · [2024 Q3 report](https://www.hpbaptist.net/2024-third-quarter-updates-from-president-brian-frable/) · [Media](../Church-History/Teachings.md)
+
+<a id="S061"></a>
+
+**S061** · [BFC recordings](https://bfchistory.org/library/recordings/) · [Media](../Church-History/Teachings.md)
+
+<a id="S062"></a>
+
+**S062** · [Taylor, Jonas Musselman and letters](https://bfchistory.org/biographies/jonas-musselman/) · [F01](../Family-History/History.md#F01) [F02](../Family-History/History.md#F02) [C02](../Church-History/History.md#C02) · [P07](Lineage.md#P07) [P08](Lineage.md#P08) [P09](Lineage.md#P09) [P10](Lineage.md#P10) [P11](Lineage.md#P11) [P21](Lineage.md#P21) [P22](Lineage.md#P22) [P28](Lineage.md#P28)
+
+<a id="S063"></a>
+
+**S063** · [Minder, Der Täuferjäger pp. 19–20](https://ghgb.ch/extern/MBlatt2008-35.pdf#page=11) · [F01](../Family-History/History.md#F01) · [P05](Lineage.md#P05) [P06](Lineage.md#P06)
+
+<a id="S064"></a>
+
+**S064** · [Friedrichstadt town history](https://www.friedrichstadt.de/die-stadt-entdecken/sehenswuerdigkeiten/stadtgeschichte/) · [F01](../Family-History/History.md#F01)
+
+<a id="S065"></a>
+
+**S065** · [Friedrichstadt Mennonite church](https://www.friedrichstadt.de/poi/mennonitenkirche) · [F01](../Family-History/History.md#F01)
+
+<a id="S066"></a>
+
+**S066** · [1895 Aulennest property record](https://www.query.sta.be.ch/detail.aspx?ID=59190) · [F01](../Family-History/History.md#F01)
+
+<a id="S067"></a>
+
+**S067** · [GAMEO, Musselman surname](https://gameo.org/index.php?title=Musselman_%28Musselmann%2C_Moselmann%29_family) · [F01](../Family-History/History.md#F01) [C01](../Church-History/History.md#C01) · [P07](Lineage.md#P07)
+
+<a id="S068"></a>
+
+**S068** · [Musselman family account p. 97](https://www.seekingmyroots.com/members/files/G002192.pdf#page=97) · [F01](../Family-History/History.md#F01) [C01](../Church-History/History.md#C01) · [P07](Lineage.md#P07)
+
+<a id="S069"></a>
+
+**S069** · [Larry Landis research notes](https://math.uww.edu/~mcfarlat/pictures/Larry_Landis_document.htm) · [F01](../Family-History/History.md#F01) · [P06](Lineage.md#P06) [P07](Lineage.md#P07)
+
+<a id="S070"></a>
+
+**S070** · [Lauperswil church register catalog](https://www.query.sta.be.ch/detail.aspx?ID=220166) · [F01](../Family-History/History.md#F01) · [P01](Lineage.md#P01)
+
+<a id="S071"></a>
+
+**S071** · [Lauperswil volume 3](https://www.query.sta.be.ch/detail.aspx?ID=225424) · [F01](../Family-History/History.md#F01) · [P04](Lineage.md#P04) [P05](Lineage.md#P05)
+
+<a id="S072"></a>
+
+**S072** · [Rüderswil register catalog](https://www.query.sta.be.ch/detail.aspx?ID=220203) · [F01](../Family-History/History.md#F01) · [P05](Lineage.md#P05)
+
+<a id="S073"></a>
+
+**S073** · [Hostettler finding aid](https://www.query.sta.be.ch/detail.aspx?ID=239463) · [F01](../Family-History/History.md#F01)
+
+<a id="S074"></a>
+
+**S074** · [Hostettler Anabaptist files](https://www.query.sta.be.ch/detail.aspx?ID=239469) · [F01](../Family-History/History.md#F01) · [P05](Lineage.md#P05)
+
+<a id="S075"></a>
+
+**S075** · [Lauperswil early transcription](https://www.query.sta.be.ch/detail.aspx?ID=371360) · [F01](../Family-History/History.md#F01) · [P01](Lineage.md#P01) [P02](Lineage.md#P02)
+
+<a id="S076"></a>
+
+**S076** · [Arthur Sr. obituary, search Frable](https://www.genealogybuff.com/pa/pa-wayne.htm) · [F03](../Family-History/History.md#F03) · [P17](Lineage.md#P17) [P18](Lineage.md#P18) [P24](Lineage.md#P24) [P25](Lineage.md#P25) [P26](Lineage.md#P26)
+
+<a id="S077"></a>
+
+**S077** · [Veteran burial index, search Frable](https://www.interment.net/united-states/pennsylvania/veterans-burials/records.php?page=694) · [F03](../Family-History/History.md#F03) · [P17](Lineage.md#P17)
+
+<a id="S078"></a>
+
+**S078** · [1989 Scranton alternate](https://bfchistory.org/conference/minutes-of-conference/1989-annual-conference-minutes/) · [C03](../Church-History/History.md#C03) · [P17](Lineage.md#P17)
+
+<a id="S079"></a>
+
+**S079** · [1966 applicant from Moscow](https://bfchistory.org/conference/minutes-of-conference/1966-annual-conference-minutes/) · [C03](../Church-History/History.md#C03) · [P18](Lineage.md#P18)
+
+<a id="S080"></a>
+
+**S080** · [Seven Men, founding meeting](https://bfchistory.org/history-of-bfc/seven-men/) · [F02](../Family-History/History.md#F02) [C02](../Church-History/History.md#C02) · [P10](Lineage.md#P10) [P11](Lineage.md#P11)
+
+<a id="S081"></a>
+
+**S081** · [1900 Allen memorial](https://bfchistory.org/conference/minutes-of-conference/1900-annual-conference-minutes/) · [F02](../Family-History/History.md#F02) [C02](../Church-History/History.md#C02) · [P12](Lineage.md#P12)
+
+<a id="S082"></a>
+
+**S082** · [Harvey Brunner biography](https://bfchistory.org/biographies/harvey-brunner-musselman/) · [F02](../Family-History/History.md#F02) [C02](../Church-History/History.md#C02) · [P22](Lineage.md#P22) [P23](Lineage.md#P23) [P28](Lineage.md#P28)
+
+<a id="S083"></a>
+
+**S083** · [Pauline memorial, January 2005](https://bfchistory.org/society-newsletters/christmas-beulah-mann-and-early-lay-leaders-society-newsletter-january-2005/) · [F02](../Family-History/History.md#F02) [C02](../Church-History/History.md#C02) · [P13](Lineage.md#P13) [P14](Lineage.md#P14) [P15](Lineage.md#P15) [P18](Lineage.md#P18) [P19](Lineage.md#P19) [P20](Lineage.md#P20) [P27](Lineage.md#P27)
+
+<a id="S084"></a>
+
+**S084** · [Lauperswil volume 2](https://www.query.sta.be.ch/detail.aspx?ID=225423) · [F01](../Family-History/History.md#F01) · [P03](Lineage.md#P03) [P04](Lineage.md#P04)
+
+<a id="S085"></a>
+
+**S085** · [Surname project, context only](https://www.familytreedna.com/groups/mosimann/about/background) · [F01](../Family-History/History.md#F01)
+
+<a id="S086"></a>
+
+**S086** · [B. Bryan biography](https://bfchistory.org/biographies/b-bryan-musselman/) · [C02](../Church-History/History.md#C02) · [P23](Lineage.md#P23)
