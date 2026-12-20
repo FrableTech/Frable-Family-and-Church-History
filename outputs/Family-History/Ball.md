@@ -2,7 +2,11 @@
 
 [Woods family](Chester.md) · [Diagram](../Diagrams/Ball.svg) · [Evidence register](../Source/Sources.md#S112)
 
-**Finding.** The evidence is strongest for identifying D. C. Ball as Daniel Charles Ball. It weakens one generation earlier. No record reviewed names Rosetta as a daughter of Daniel S. and Alvira C. Ball. They remain candidates for the narrator’s third-great-grandparents.
+**Finding.** The evidence is strongest for identifying D. C. Ball as Daniel Charles Ball. It weakens one generation earlier. No record reviewed names Rosetta as a daughter of Daniel S. and Alvira C. Ball. They remain candidates for the narrator’s third-great-grandparents. **This is an open connection in the master lineage.**
+
+## Continue upward from the open connection
+
+The next upward branch is Daniel S. Ball and Alvira C. Ball. Keep their parents and birthplaces blank until a census, marriage, probate or church record identifies them. Search the surname with Daniel S., Daniel, Alvira, Elvira and Alvera, then compare ages, household members and migration before attaching a parent.
 
 ## Two Daniels, three households
 
