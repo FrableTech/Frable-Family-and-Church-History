@@ -28,6 +28,8 @@ style P32 fill:#ddf4ef,color:#074b46,stroke:#21877d
 
 ## Testing the Ball connection
 
+[Daniel and Alvira · Chester photographs, Phroso news and the Lois Woods lead](Ball.md)
+
 The [Gilbert genealogy, entry 252](https://www.beckfoot.info/TGilbert4.htm) lists George A. and Edward H. among the sons of Daniel Charles Ball and Florence Agnes Powell. Its reported death date and location for Florence match the Chester index. That makes this a family worth testing against the uncle and cousin in the obituaries. The genealogy calls Daniel Charles’s father Daniel T., while Chester lists Daniel S. Ball. Neither source establishes Rosetta’s parents.
 
 1. Search the [Oklahoma marriage collection](https://www.familysearch.org/en/search/collection/1709399) for Woods and Ball around January 13, 1902. Check witnesses and residences against the 1900 census before choosing an Illinois household for Thomas.

@@ -449,3 +449,39 @@
 <a id="S111"></a>
 
 **S111** · [FamilySearch, Oklahoma marriage collection, finding aid](https://www.familysearch.org/en/search/collection/1709399) · [Chester](../Family-History/Chester.md) · P36 P37
+
+<a id="S112"></a>
+
+**S112** · [Chester, Daniel S. and Alvira C. Ball marker photograph](https://www.okcemeteries.net/major/chester/balldasalc.htm) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S113"></a>
+
+**S113** · [Chester, Florence, Charles and Daniel C. Ball monument](https://www.okcemeteries.net/major/chester/ballfcd.htm) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S114"></a>
+
+**S114** · [Fairview Republican, June 10, 1904, p. 5, Phroso Items](https://gateway.okhistory.org/ark%3A/67531/metadc848451/m1/5/) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S115"></a>
+
+**S115** · [Fairview Republican, July 12, 1912, p. 9, Phroso news](https://gateway.okhistory.org/ark%3A/67531/metadc1720628/m1/9/) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S116"></a>
+
+**S116** · [Joan Huseman Ball, Ball Family History, catalog preview](https://books.google.com/books/about/Ball_Family_History.html?id=Y8EwAAAAMAAJ) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S117"></a>
+
+**S117** · [Doris LeClerc Ball, The Ball Family of the Potomac, catalog preview](https://books.google.com/books/about/The_Ball_family_of_the_Potomac_1654_2004.html?id=fe0YAQAAMAAJ) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S118"></a>
+
+**S118** · [Ball Family Association, descendants of William, name comparison](https://ballfamilyassociation.org/descendants-of-william-the-immigrant-ball/) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S119"></a>
+
+**S119** · [Oklahoma probate collection, search lead](https://www.familysearch.org/en/search/collection/2063710) · [Ball comparison](../Family-History/Ball.md) · P37 research only
+
+<a id="S120"></a>
+
+**S120** · [1930 census collection, Aztec search lead](https://www.familysearch.org/en/search/collection/1810731) · [Ball comparison](../Family-History/Ball.md) · P42 research only

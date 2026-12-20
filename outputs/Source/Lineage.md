@@ -162,7 +162,7 @@
 
 <a id="P37"></a>
 
-**P37 · Rosetta C. Ball Woods** 1867–1909. July 4 or 8 disputed. [Chester](../Family-History/Chester.md) · S102 S106 S107 S108
+**P37 · Rosetta C. Ball Woods** 1867–1909. July 4 or 8 disputed. [Proposed Ball parents](../Family-History/Ball.md). [Chester](../Family-History/Chester.md) · S102 S106 S107 S108
 
 <a id="P38"></a>
 
