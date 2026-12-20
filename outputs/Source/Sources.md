@@ -541,3 +541,15 @@
 <a id="S134"></a>
 
 **S134** · [Pennsylvania State Archives, passenger list coverage](https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/ships-passenger-lists) · Kunkletown migration research only.
+
+<a id="S135"></a>
+
+**S135** · [1900 Bishop Township, Woods County ED 216, sheet 8A line 49, probable Thomas H. Wood](https://archive.org/details/12thcensusofpopu1343unit/page/n101/mode/1up) · NARA roll 1343, PDF page 102 · [Rows](Originals/Woods-1900-8A.jpg) · P36
+
+<a id="S136"></a>
+
+**S136** · [1910 Bishop Township, Major County ED 167, sheet 4B lines 78–81, Tom H. Woods and Ira Ball](https://archive.org/details/13thcensus1910po1262unit/page/n11/mode/1up) · NARA roll 1262, PDF page 12 · [Rows](Originals/Woods-1910-4B.jpg) · P36 P32 P41
+
+<a id="S137"></a>
+
+**S137** · [1910 Bishop Township, Major County ED 167, sheet 2A lines 10–15, Lois Woods with Daniel C. Ball](https://archive.org/details/13thcensus1910po1262unit/page/n6/mode/1up) · NARA roll 1262, PDF page 7 · [Rows](Originals/Woods-1910-2A.jpg) · P42

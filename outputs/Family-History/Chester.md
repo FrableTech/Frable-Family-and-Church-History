@@ -10,6 +10,16 @@ Thomas was born in Illinois on June 9, 1858. His obituary places him in Bishop T
 
 The [Chester Cemetery register](https://www.okcemeteries.net/major/chester/chester.htm) gives Rosetta’s birth as August 15, 1867. The couple lost their infant Thomas on March 23, 1909, the day of his birth. Rosetta died that July. Her husband’s obituary gives July 4 and the cemetery index gives July 8. The [marker photos](https://www.okcemeteries.net/major/chester/woodsrcb.htm) show her middle initial C. The newer marker gives only years, and the earlier inscription is too faint to settle the day confidently.
 
+## Thomas’s parents and the Illinois search
+
+Both census entries report Illinois as the birthplace of Thomas, his father and his mother. Neither names the parents. The records may reflect the same informant. Search both Wood and Woods for a child about two in 1860, twelve in 1870 and twenty-two in 1880. Prioritize households with Illinois-born parents, then look for a sibling obituary or estate naming Thomas in Oklahoma before attaching a couple.
+
+**June 14, 1900.** [Bishop Township, sheet 8A, line 49](../Source/Sources.md#S135) · [Read the row](../Source/Originals/Woods-1900-8A.jpg). The surname appears to read Wood. Thomas H., a single farmer aged 41, reported June 1858. The census reference date was June 1, before his birthday. The month, year, township and marital status strongly support this identification. Rosetta appears on the preceding sheet with Daniel Ball.
+
+**1910.** [Bishop Township, sheet 4B, household 83](../Source/Sources.md#S136) · [Read lines 78–81](../Source/Originals/Woods-1910-4B.jpg). Tom H. Woods, a widowed farmer aged 51, lived with two sons and a nephew. The sons appear as Cecil G., six, and Woodard R., five. Both were born in Oklahoma to an Illinois father and Iowa mother. The younger boy’s age fits Raymond Willard, but the names differ. Neither identification with Raymond or Teddy is settled. Ira Ball, 22, is explicitly recorded as Tom’s nephew.
+
+[Sheet 2A, household 26](../Source/Sources.md#S137) · [Read lines 10–15](../Source/Originals/Woods-1910-2A.jpg). Lois Woods, two, appears as niece of Daniel C. Ball, whose given name is overwritten. This supports the family connection described in Thomas’s obituary. The census cannot establish a legal adoption. Lois’s row lists Indiana for her father, conflicting with Thomas’s own entries.
+
 ## Where the children went
 
 Thomas died August 27, 1916 at E. H. Ball’s home in Fairbanks. Raymond had been four when Rosetta died and was eleven when he lost Thomas. Solid arrows indicate parentage. Dotted arrows show arrangements reported by 1916. Only Lois is described as adopted.
@@ -36,4 +46,4 @@ The [Gilbert genealogy, entry 252](https://www.beckfoot.info/TGilbert4.htm) list
 2. Compare the 1910 Woods and Ball households with the 1920 entries for Raymond and Teddy under both surnames. Check Major County probate and guardianship indexes after August 1916. Search earlier for Lois under Woods and Ball since her reported adoption predates the obituary.
 3. Look for Daniel Charles Ball’s probate file near Aztec, San Juan County, New Mexico, where the Gilbert genealogy reports his death on June 15, 1928. A reference to Lois or Rosetta would help distinguish this family from namesakes.
 
-No marriage image, census household, adoption order or land patent has yet been verified for this couple.
+No marriage image, adoption order or land patent has yet been verified for this couple.

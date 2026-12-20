@@ -158,7 +158,7 @@
 
 <a id="P36"></a>
 
-**P36 · Thomas Henry Woods** 1858–1916. Born in Illinois. Married Rosetta January 13, 1902. [Chester](../Family-History/Chester.md) · S102 S106 S107
+**P36 · Thomas Henry Woods** 1858–1916. Married Rosetta January 13, 1902. The 1910 census and a likely 1900 match list Illinois for Thomas and both parents. Their names remain unknown. [Chester](../Family-History/Chester.md) · S102 S106 S107 S135 S136
 
 <a id="P37"></a>
 
