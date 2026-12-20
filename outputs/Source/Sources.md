@@ -365,3 +365,19 @@
 <a id="S090"></a>
 
 **S090** · [Library of Congress, American Weekly Mercury holdings](https://wwws.loc.gov/rr/news/18th/546.html) · [F01 ship investigation](../Family-History/Laurel.md) · P07 search only
+
+<a id="S091"></a>
+
+**S091** · [Lauperswil 1, baptism and marriage register](https://www.query.sta.be.ch/detail.aspx?ID=225422) · [Research lead](../Family-History/Peter.md) · P01 P02 P03
+
+<a id="S092"></a>
+
+**S092** · [Family group sheet F806, compiled dates](https://www.jandjmason.com/familygroup.php?familyID=F806&tree=tree_1) · [Research lead](../Family-History/Peter.md) · P01 P02 P03
+
+<a id="S093"></a>
+
+**S093** · [Mosimann von Lauperswil, forum leads](https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?p=108910) · [Research lead](../Family-History/Peter.md) · P05
+
+<a id="S094"></a>
+
+**S094** · [Lauperswil contents, 1715–1724 movements](https://www.query.sta.be.ch/Dateien/19/D95477.pdf#page=2) · [Research lead](../Family-History/Peter.md) · P05 P06 P07

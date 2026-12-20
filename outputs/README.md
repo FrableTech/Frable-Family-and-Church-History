@@ -9,7 +9,7 @@ Start with P16, Brian Frable. Follow P15 through the Thomann and Musselman line 
 ## Indexes
 
 - [28 people](Source/People.csv) and their selected parent relationships
-- [91 citations and leads](Source/Citations.csv), including family testimony S000. F01–F04 and C01–C04 identify narrative sections. A single publication may have multiple page references.
+- [95 citations and leads](Source/Citations.csv), including family testimony S000. F01–F04 and C01–C04 identify narrative sections. A single publication may have multiple page references.
 - [70 monthly directory links](Source/Kona-Media.csv) identified by K plus year and month
 - [Recording accession template](Source/Recordings.csv)
 
@@ -35,3 +35,5 @@ The [original ZIP](Archive/Frable-Archive.zip) preserves the 11 exported files. 
 - [Brian and Arthur Frable](Archive/Pages/Ministry.md) · [Teaching archive and recovery list](Archive/Pages/Teaching-archive.md) · [Musselman and Mosimann research](Archive/Pages/Musselman-Mosimann.md)
 
 [Immigration investigation · The Laurel, August 1720](Family-History/Laurel.md)
+
+[Peter Mosiman and the Upper Milford claim](Family-History/Peter.md)
