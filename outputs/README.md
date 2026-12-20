@@ -2,6 +2,8 @@
 
 Research snapshot • 20 December 2026
 
+**Diagrams** · [Family tree](Diagrams/Family.md) · [Migration routes](Diagrams/Migration.md) · [Church timeline](Diagrams/Church.md)
+
 [Project index](README.md) · [Lineage](Source/Lineage.md) · [Sources](Source/Sources.md) · [Family](Family-History/History.md) · [Church](Church-History/History.md) · [Teachings](Church-History/Teachings.md)
 
 Start with P16, Brian Frable. Follow P15 through the Thomann and Musselman line or P18 to the Frables. P01–P07 are a proposed line. P17 is the Scranton delegate and P18 the Harleysville minister.
