@@ -1,6 +1,7 @@
 """Run with Python 3 and markdown2 2.5.3 to rebuild the standalone edition."""
 from pathlib import Path
 import base64,csv,html,re,os
+import timeline
 import markdown2
 os.chdir(Path(__file__).parent/'outputs')
 e=html.escape
@@ -46,15 +47,17 @@ def chapter(path):
 out=['''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Frable • Family &amp; Church History</title>
 <style>
+'''+timeline.CSS+'''
 *{box-sizing:border-box}body{margin:0;background:#f8f4ea;color:#253c35;font:17px/1.62 Georgia,serif}header{background:#123f37;color:#fff9e8;padding:38px 6vw 32px}header h1{font-size:clamp(40px,7vw,78px);font-weight:400;letter-spacing:-.04em;line-height:1.03;margin:14px 0}header p{margin:0;color:#e7d8b9}small,nav,input,button,summary,.tag{font:600 13px/1.5 system-ui,sans-serif}small,.tag{color:#924628}.tag{letter-spacing:.16em;text-transform:uppercase}header .tag{color:#e9c288}nav{display:flex;gap:20px;align-items:center;overflow:auto;white-space:nowrap;background:#fffcf5;border-bottom:1px solid #d6cfbc;padding:14px 5vw;position:sticky;top:0;z-index:3}nav a{text-decoration:none}a{color:#116053;text-underline-offset:3px}a:hover{color:#a94a20}main{max-width:1160px;margin:auto;padding:24px 4vw 100px}section,article,figure{margin:0 0 32px}h1,h2,h3{line-height:1.2;font-weight:normal}h2,article h1{font-size:34px}h3{font-size:24px}article{max-width:780px;margin:auto;overflow-wrap:anywhere}article h2{font-size:27px;margin-top:40px}input{width:100%;border:1px solid #aaa693;padding:14px 18px;border-radius:6px;background:#fffdf7;font-size:16px}button,summary{cursor:pointer;color:#164b41}button{background:#fffdf7;border:1px solid #aaa693;padding:8px 13px;border-radius:6px}.grid,.tree>li>ul{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card,.tree>li>ul>li,figure,details{background:#fffdf7;border:1px solid #dbd5c5;border-radius:8px;padding:16px;margin:8px 0}.tree,.tree ul{list-style:none;padding:0}.tree>li{text-align:center}.tree>li>a{display:inline-block;background:#17483f;color:white;padding:8px 24px;border-radius:24px}.tree>li>ul>li{text-align:left;border-top:4px solid #a85530}.tree>li>ul>li+li{border-top-color:#287064}.tree>li>ul>li>a{font-size:22px}.tree ul ul{padding-left:clamp(7px,1vw,14px);border-left:1px solid #bcad91}.tree ul ul li:before{content:'─ ';color:#bcad91}.tree li{padding-top:6px}.tree a{text-decoration:none}.tree a:hover{text-decoration:underline}.card h3{margin:4px 0}.card p{margin:5px 0}blockquote{margin:15px 0;border-left:3px solid #a85530;padding:10px 20px;background:#efe7d7}table{display:block;overflow:auto;border-collapse:collapse;font-size:15px}th,td{padding:8px;text-align:left;border-bottom:1px solid #ddd2bd}figure{overflow:auto}figure img{cursor:zoom-in}img{display:block;max-width:100%;margin:auto}img.large{cursor:zoom-out;max-width:none;min-width:1200px}figcaption{margin-bottom:12px}summary{font-size:16px}.row{padding:12px 0;border-bottom:1px solid #d6cfbc;overflow-wrap:anywhere}small{display:inline-block} [id]{scroll-margin-top:75px}:target.card,:target.row{background:#fbe6bb} [hidden]{display:none!important}footer{margin-top:50px;border-top:1px solid #bcad91;padding-top:16px}
 @media(max-width:780px){.grid,.tree>li>ul{grid-template-columns:1fr}.tree>li>ul>li{padding:10px}.tree{font-size:15px}nav{gap:15px}}
 @media print{nav,input,button,footer,#matches{display:none}header{background:white;color:black}header p{color:black}.card,figure{break-inside:avoid}img.large{min-width:0;max-width:100%}}
 </style>
 <header><div class="tag">Private family archive</div><h1>The Frable Family</h1><p>Family &amp; church history · From Pennsylvania to Oklahoma and beyond</p></header>
-<nav><a href="#home">Family tree</a><a href="#stories">Chapters</a><a href="#people">People</a><a href="#charts">Diagrams</a><a href="#sources">Sources</a><a href="#search">Search</a></nav>
+<nav><a href="#timeline">Timeline</a><a href="#home">Family tree</a><a href="#stories">Chapters</a><a href="#people">People</a><a href="#charts">Diagrams</a><a href="#sources">Sources</a><a href="#search">Search</a></nav>
 <main><input type="search" id="search" aria-label="Search the archive" placeholder="Search names, places, chapters or source numbers…"><div id="matches" aria-live="polite"></div>
 <section id="home"><h2>Two sides of the family</h2><p>Start with the narrator and follow the indented lines back to parents. Select any name for family connections and evidence. The people index also includes siblings and other relatives.</p>''']
 out.append('<ul class="tree">'+branch('P40')+'</ul>')
+out.append('</section>'+timeline.render(people)+'<section>')
 out.append('''<h2>Where the records leave gaps</h2><div class="grid"><div class="card"><div class="tag">Frable</div><h3><a href="#chapter1">Who were Louis’s parents?</a></h3>The family remembers Kunkletown. A county history traces local Frables to Moses, but the generations connecting Louis to that household remain unknown. England and Switzerland are competing origin claims.</div><div class="card"><div class="tag">Mosiman and Musselman</div><h3><a href="#chapter4">Who crossed the Atlantic?</a></h3>The proposed Swiss line reaches Peter Mosiman around 1520. The relationship between Michael Mosiman and Jacob Musselman and the ship of arrival remain open.</div><div class="card"><div class="tag">Woods and Ball</div><h3><a href="#imgBall-1900-rows">Read the 1900 census</a></h3>Rosetta appears as Daniel’s daughter in Oklahoma Territory. Daniel and both his parents were recorded as English-born. His parents’ names are still unknown.</div><div class="card"><div class="tag">Woods</div><h3><a href="#chapter6">Where was Thomas’s family from?</a></h3>Two censuses point to Illinois for Thomas and both parents. See the 1910 household with his sons and nephew Ira Ball.</div><div class="card"><div class="tag">Church history</div><h3><a href="#chapter8">The Upper Milford meeting</a></h3>In 1858 David Musselman hosted a gathering in his home. Follow the family through the congregations, publications and ministries that grew over the next generations.</div></div></section>
 <section id="stories"><h2>Chapters</h2><div class="grid">''')
 for i,(path,title) in enumerate(chapters.items()):
@@ -81,6 +84,7 @@ for s,title,url,used,persons in refs:
     out.append(f'<div class="row" id="{s}"><small>{s}</small> &nbsp; '+(link('',title).replace('href="#"',f'href="{e(url)}"') if url else e(title))+'</div>')
 out.append('''</section><footer>Private family edition · Contains information about living relatives. <a href="#home">Back to the tree</a></footer></main>
 <script>
+'''+timeline.JS+'''
 const q=document.querySelector('input'), matches=document.querySelector('#matches');
 const index=[...document.querySelectorAll('article,#people .card,.row,figure')].map(el=>[el.id,el.querySelector('h1,h3,figcaption')?.textContent||el.textContent,el.textContent.toLowerCase()]);
 q.oninput=()=>{

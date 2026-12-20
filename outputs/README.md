@@ -47,3 +47,7 @@ The [original ZIP](Archive/Frable-Archive.zip) preserves the 11 exported files. 
 [Immigration investigation · The Laurel, August 1720](Family-History/Laurel.md)
 
 [Peter Mosiman and the Upper Milford claim](Family-History/Peter.md)
+
+## Interactive timeline
+
+[Open the offline timeline](Frable-Family-History.html#timeline). Fifty dated events can be filtered by branch, evidence status, year range and text. Dates are drawn from existing research, with approximate and proposed events identified. Rebuild with build_history.py and timeline.py.
