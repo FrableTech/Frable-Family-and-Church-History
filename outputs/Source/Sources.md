@@ -813,3 +813,15 @@
 <a id="S202"></a>
 
 **S202** · [Yoder Newsletter issue3 April1984 naturalization petition notes7 and10](https://yodernewsletter.org/newsletters/v3/) · [Jacob and Anna research audit](../Family-History/Jacob-Anna-Landis.md).
+
+<a id="S203"></a>
+
+**S203** · User-supplied Pennsylvania German Pioneers index p536 PDF and screenshot · [Offline family page guide](../Family-History/Pioneers-Family-Page-Guide.md).
+
+<a id="S204"></a>
+
+**S204** · User-supplied Pennsylvania German Pioneers Volume II facsimiles 1727–1775 · [Offline family page guide](../Family-History/Pioneers-Family-Page-Guide.md).
+
+<a id="S205"></a>
+
+**S205** · Pennsylvania German Pioneers Volume I selected Mussellmann index reference pages · [Offline family page guide](../Family-History/Pioneers-Family-Page-Guide.md).
