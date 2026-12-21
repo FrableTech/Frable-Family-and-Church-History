@@ -661,3 +661,11 @@
 <a id="S164"></a>
 
 **S164** · [Henry Bourdette Wood, cemetery compilation, competing identification](https://peoplelegacy.com/henry_bourdette_wood-0i0y6e) · Unconnected candidate.
+
+<a id="S165"></a>
+
+**S165** · [Yoder newsletter, Landis will citation I:397, file 255](https://cdn.cocodoc.com/cocodoc-form-pdf/pdf/7201242-fillable-yoder-newsletter-online-form-yodernewsletter.pdf#page=4) · P07 P08.
+
+<a id="S166"></a>
+
+**S166** · Family confirmation through immigrant Jacob and son Jacob, current research session · P07 P08.
