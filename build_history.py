@@ -13,6 +13,7 @@ refs=read('Citations')
 chapters={'Family-History/History':'Generations & migration','Family-History/Kunkletown':'Kunkletown Frables','Family-History/Sachse':'Sachse sisters','Family-History/Peter':'Peter Mosiman','Family-History/Laurel':'The Laurel voyage','Family-History/Woods':'Woods & Corbett','Family-History/Chester':'Woods & Ball','Family-History/Ball':'Daniel & Alvira Ball','Church-History/History':'Church history','Church-History/Teachings':'Teachings & recordings'}
 chapters['Family-History/Mosiman-Connections']='Mosiman & Musselman connections'
 chapters['Family-History/BFC-Research']='BFC family collection & sources'
+chapters['Family-History/Jonas-Newspapers']='Jonas newspaper collection'
 ids={p+'.md':'chapter'+str(i) for i,p in enumerate(chapters)}
 ids.update({'README.md':'home','Source/Sources.md':'sources','Source/Lineage.md':'people','Diagrams/Family.md':'charts'})
 images=list(sorted(Path('Diagrams').glob('*.svg')))+list(sorted(p for p in Path('Source/Originals').iterdir() if p.suffix in ('.png','.jpg')))
@@ -43,7 +44,7 @@ def chapter(path):
         if url.startswith(('https:','http:','#')): return m[0]
         file,_,anchor=url.partition('#')
         key=os.path.normpath(os.path.join(os.path.dirname(path),file))
-        return 'href="#'+(anchor or ids[key])+'"'
+        return ('href="'+key+'"') if key not in ids else 'href="#'+(anchor or ids[key])+'"'
     body=markdown2.markdown(md,extras=['tables','strike'])
     body=body.replace('../Source/Originals/Ball-1900-rows.png','data:image/png;base64,'+base64.b64encode(Path('Source/Originals/Ball-1900-rows.png').read_bytes()).decode())
     return re.sub(r'href="([^"]+)"',resolve,body)

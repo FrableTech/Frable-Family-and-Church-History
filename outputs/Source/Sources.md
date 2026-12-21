@@ -745,3 +745,23 @@
 <a id="S185"></a>
 
 **S185** · [1912 General Conference minutes](https://bfchistory.org/conference/minutes-of-general-conference/1912-general-conference-minutes/) · BFC collection and source audit.
+
+<a id="S186"></a>
+
+**S186** · [Waterloo, electronic manuscript index, Hist.Mss.27 file 1](https://uwaterloo.ca/mennonite-archives-ontario/catalogs/archives/electronic-manuscripts) · Newspaper source tracing.
+
+<a id="S187"></a>
+
+**S187** · [EMCC Archives East detailed catalog, Gospel Banner holdings](https://emccarchiveseast.ca/detailed-catalogue-index/) · Newspaper source tracing.
+
+<a id="S188"></a>
+
+**S188** · [BFC Gospel Banner category, no issue list exposed on review](https://bfchistory.org/category/the-gospel-banner/) · Newspaper source tracing.
+
+<a id="S189"></a>
+
+**S189** · [Midnight Robber newsletter, David Musselman newspaper references](https://bfchistory.org/society-newsletters/the-midnight-robber-strange-events-in-hellertown-and-father-gehmans-fictional-words-of-encouragement-society-newsletter/) · Newspaper source tracing.
+
+<a id="S190"></a>
+
+**S190** · [Yesterday’s Tomorrow session 3, August 25, 1881 Jonas letter](https://bfchistory.org/documents/Yesterdays-Tomorrow/SSSES3.pdf) · Newspaper source tracing.
