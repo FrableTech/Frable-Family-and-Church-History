@@ -765,3 +765,11 @@
 <a id="S190"></a>
 
 **S190** · [Yesterday’s Tomorrow session 3, August 25, 1881 Jonas letter](https://bfchistory.org/documents/Yesterdays-Tomorrow/SSSES3.pdf) · Newspaper source tracing.
+
+<a id="S191"></a>
+
+**S191** · [Pennsylvania German Pioneers I, pp. 726–727, Minerva, list 276 C, October 13, 1769](https://archive.org/details/pennsylvaniagerm42stra/page/727/mode/1up) · Later namesakes, not assigned to P07.
+
+<a id="S192"></a>
+
+**S192** · [Pennsylvania German Pioneers III, pp. 13–14, Lydia, list 332, October 29, 1785](https://archive.org/details/pennsylvaniagerm44stra/page/14/mode/1up) · Later namesakes, not assigned to P07.
