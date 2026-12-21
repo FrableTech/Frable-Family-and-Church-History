@@ -773,3 +773,7 @@
 <a id="S192"></a>
 
 **S192** · [Pennsylvania German Pioneers III, pp. 13–14, Lydia, list 332, October 29, 1785](https://archive.org/details/pennsylvaniagerm44stra/page/14/mode/1up) · Later namesakes, not assigned to P07.
+
+<a id="S193"></a>
+
+**S193** · [Ship Registers for Philadelphia, printed pp. 254–264, supplied PDF](../Archive/Ship-Registers-Philadelphia-1726-1730.pdf) · Dates in this installment 1726–1730. No Jacob identification.

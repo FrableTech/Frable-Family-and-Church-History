@@ -19,3 +19,11 @@ The inspected images are pages of the published documentary edition, not origina
 ## How to find the pages
 
 The Arabic number is the printed page, not the digital viewer count. These archive copies have front matter. The verified local images preserve the page numbers and headings together so the list can be checked without relying on OCR.
+
+## User-supplied ship register article, 20085856.pdf
+
+[Archived PDF](../Archive/Ship-Registers-Philadelphia-1726-1730.pdf) · S193. The twelve-page file contains a JSTOR cover followed by printed pages 254–264 of *Ship Registers for the Port of Philadelphia, 1726–1775*. This installment starts November 7, 1726 and ends March 30, 1730. The overall series title extends to 1775, but this file does not.
+
+The table records vessels, masters, owners, construction locations and tonnage. These are vessel registrations, not passenger manifests. Text extraction was unreliable because the tables are sideways. Pages were rendered and rotated for a second OCR pass, with the opening and closing tables visually checked. No Laurel, Coppel, Musselman or Mosiman reference was found. Jacobs in the OCR include Senton, Philips, Kolluck and Simmons in the ship-related fields. None identifies our immigrant.
+
+This file cannot establish or exclude Jacob’s arrival in 1720. The original American Weekly Mercury shipping notice remains the relevant Laurel lead in the separate voyage chapter. No ship is assigned to Jacob.
