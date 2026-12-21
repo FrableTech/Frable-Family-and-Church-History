@@ -19,6 +19,7 @@ chapters['Family-History/Ships-Before-1724']='Ships before 1724'
 chapters['Family-History/Mennonite-Encyclopedia-1957']='Encyclopedia and 1743 account'
 chapters['Family-History/Jacob-Anna-Landis']='Jacob, Anna and Landis records'
 chapters['Family-History/Pioneers-Family-Page-Guide']='Passenger index page guide'
+chapters['Family-History/Samuel-1732-John-Anna']='Hans and Anna on Samuel, 1732'
 ids={p+'.md':'chapter'+str(i) for i,p in enumerate(chapters)}
 ids.update({'README.md':'home','Source/Sources.md':'sources','Source/Lineage.md':'people','Diagrams/Family.md':'charts'})
 images=list(sorted(Path('Diagrams').glob('*.svg')))+list(sorted(p for p in Path('Source/Originals').iterdir() if p.suffix in ('.png','.jpg')))

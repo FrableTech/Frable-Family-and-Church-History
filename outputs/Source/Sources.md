@@ -825,3 +825,7 @@
 <a id="S205"></a>
 
 **S205** · Pennsylvania German Pioneers Volume I selected Mussellmann index reference pages · [Offline family page guide](../Family-History/Pioneers-Family-Page-Guide.md).
+
+<a id="S206"></a>
+
+**S206** · [John and Anna Mosiman, Samuel 1732 screenshots and candidate notes](../Family-History/Samuel-1732-John-Anna.md) · Ages 23 and 20. No family relationship stated.
