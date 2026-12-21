@@ -777,3 +777,23 @@
 <a id="S193"></a>
 
 **S193** · [Ship Registers for Philadelphia, printed pp. 254–264, supplied PDF](../Archive/Ship-Registers-Philadelphia-1726-1730.pdf) · Dates in this installment 1726–1730. No Jacob identification.
+
+<a id="S194"></a>
+
+**S194** · [American Weekly Mercury volume 4 printed p100 Globe advertisement](https://archive.org/download/americanweeklyme04brad/page/n103.jpg) · Ship research only. No Jacob identification.
+
+<a id="S195"></a>
+
+**S195** · [Dailey The Borneman’s of Fruitville Winter 2022 pp2–4](https://www.limerickpahistory.org/wp-content/uploads/2023/11/LTHS-Newsletter-2022-4-Winter-Reduced.pdf) · Ship research only. No Jacob identification.
+
+<a id="S196"></a>
+
+**S196** · [Wust Direct German Immigration to Maryland pp19–20 note4](https://loyolanotredamelib.org/php/report05/articles/pdfs/Report37Wustp19-28.pdf) · Ship research only. No Jacob identification.
+
+<a id="S197"></a>
+
+**S197** · [Colonial Society December 1903 reproduction September9 1717 council entry](https://www.colonialsociety.org/publications/124/december-meeting-1903) · Ship research only. No Jacob identification.
+
+<a id="S198"></a>
+
+**S198** · [American Weekly Mercury January15 1722/23 printed p6 Elk River advertisement](https://archive.org/download/americanweeklyme04brad/page/n13.jpg) · Ship research only. No Jacob identification.
