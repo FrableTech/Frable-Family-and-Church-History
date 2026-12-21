@@ -829,3 +829,23 @@
 <a id="S206"></a>
 
 **S206** · [John and Anna Mosiman, Samuel 1732 screenshots and candidate notes](../Family-History/Samuel-1732-John-Anna.md) · Ages 23 and 20. No family relationship stated.
+
+<a id="S207"></a>
+
+**S207** · [Bern archive GEN2042 Mosimann family file](https://dls.sta.be.ch/records/10268) · [English archive guide](../Family-History/Bern-Mosimann-Archive.md). Catalog inspected, no new parentage proved.
+
+<a id="S208"></a>
+
+**S208** · [Bern archive Lauperswil parish books and K Lauperswil5](https://dls.sta.be.ch/records/225426) · [English archive guide](../Family-History/Bern-Mosimann-Archive.md). Catalog inspected, no new parentage proved.
+
+<a id="S209"></a>
+
+**S209** · [Ernst Mosimann 1936 Signau family history catalog entry StAB BA1854](https://dls.sta.be.ch/records/9931867370105527) · [English archive guide](../Family-History/Bern-Mosimann-Archive.md). Catalog inspected, no new parentage proved.
+
+<a id="S210"></a>
+
+**S210** · [Hans Minder 2007 Lauperswil genealogical tables catalog entry StAB C1787a](https://dls.sta.be.ch/records/9942973150105527) · [English archive guide](../Family-History/Bern-Mosimann-Archive.md). Catalog inspected, no new parentage proved.
+
+<a id="S211"></a>
+
+**S211** · [Bern archive FW4455 Mosimann Lauperswil image dated1932](https://dls.sta.be.ch/records/455382) · [English archive guide](../Family-History/Bern-Mosimann-Archive.md). Catalog inspected, no new parentage proved.

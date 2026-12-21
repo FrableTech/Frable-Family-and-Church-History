@@ -11,7 +11,7 @@ Start with [P40](Source/Lineage.md#P40). Follow Amanda (P29) into the [Oklahoma 
 ## Indexes
 
 - [45 people](Source/People.csv) and their selected parent relationships
-- [207 citations and leads](Source/Citations.csv), including family testimony S000. F01–F05 and C01–C04 identify narrative sections. A single publication may have multiple page references.
+- [212 citations and leads](Source/Citations.csv), including family testimony S000. F01–F05 and C01–C04 identify narrative sections. A single publication may have multiple page references.
 - [70 monthly directory links](Source/Kona-Media.csv) identified by K plus year and month
 - [Recording accession template](Source/Recordings.csv)
 
@@ -69,3 +69,5 @@ The [original ZIP](Archive/Frable-Archive.zip) preserves the 11 exported files. 
 [Mussellmann index page guide and offline PDF bundles](Family-History/Pioneers-Family-Page-Guide.md).
 
 [Hans/John and Anna, Samuel 1732](Family-History/Samuel-1732-John-Anna.md), candidate records with an age conflict on proposed motherhood.
+
+[Bern Mosimann archive guide in English](Family-History/Bern-Mosimann-Archive.md).
