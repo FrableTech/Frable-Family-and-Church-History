@@ -11,7 +11,7 @@ Start with [P40](Source/Lineage.md#P40). Follow Amanda (P29) into the [Oklahoma 
 ## Indexes
 
 - [45 people](Source/People.csv) and their selected parent relationships
-- [200 citations and leads](Source/Citations.csv), including family testimony S000. F01–F05 and C01–C04 identify narrative sections. A single publication may have multiple page references.
+- [203 citations and leads](Source/Citations.csv), including family testimony S000. F01–F05 and C01–C04 identify narrative sections. A single publication may have multiple page references.
 - [70 monthly directory links](Source/Kona-Media.csv) identified by K plus year and month
 - [Recording accession template](Source/Recordings.csv)
 
@@ -63,3 +63,5 @@ The [original ZIP](Archive/Frable-Archive.zip) preserves the 11 exported files. 
 [Ships before 1724](Family-History/Ships-Before-1724.md) compares named voyages and preserves the unresolved Jacob connection.
 
 [Mennonite Encyclopedia screenshots](Family-History/Mennonite-Encyclopedia-1957.md) preserve the competing 1743 immigration account.
+
+[Jacob, Anna and Johannes Landis](Family-History/Jacob-Anna-Landis.md) maps the will, adjoining deeds and 1734 petition lead.

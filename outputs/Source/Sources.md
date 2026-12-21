@@ -801,3 +801,15 @@
 <a id="S199"></a>
 
 **S199** · [Mennonite Encyclopedia, user-identified 1957, pp. 795–796 screenshots](../Family-History/Mennonite-Encyclopedia-1957.md) · Original user-supplied images archived. Jacob immigration 1743 conflicts with the BFC by-1724 claim. No ship named.
+
+<a id="S200"></a>
+
+**S200** · [Johannes Landis 1747 will German and English comparison with linked annotated scans](https://math.uww.edu/~mcfarlat/pictures/landis56.htm) · [Jacob and Anna research audit](../Family-History/Jacob-Anna-Landis.md).
+
+<a id="S201"></a>
+
+**S201** · [Mennonite Heritage Center immigrant brothers Jacob and Samuel family account](https://mhep.org/tag/koffel/) · [Jacob and Anna research audit](../Family-History/Jacob-Anna-Landis.md).
+
+<a id="S202"></a>
+
+**S202** · [Yoder Newsletter issue3 April1984 naturalization petition notes7 and10](https://yodernewsletter.org/newsletters/v3/) · [Jacob and Anna research audit](../Family-History/Jacob-Anna-Landis.md).

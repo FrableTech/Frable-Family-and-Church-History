@@ -38,3 +38,7 @@ The 1769 Minerva and 1785 Lydia Jacob entries are outside this cutoff. They rema
 ## Later competing account
 
 [S199, encyclopedia screenshots](Mennonite-Encyclopedia-1957.md) assigns immigration in 1743 to Jacob of the Swamp congregation and names Michael as his son. Keep a separate 1743 ship search pending identification. This does not establish that Michael immigrated in the 1740s.
+
+## Landis audit and earlier-presence lead
+
+The [Jacob and Anna audit](Jacob-Anna-Landis.md) adds a reported 1734 naturalization petition and separates the 1743 land purchases from immigration. The arrival date remains unresolved.
