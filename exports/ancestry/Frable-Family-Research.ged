@@ -1,0 +1,1590 @@
+0 HEAD
+1 SOUR FRABLE_PROJECT
+2 VERS 1.0
+2 NAME Frable Family and Church History separate export
+1 SUBM @SUB1@
+1 FILE Frable-Family-Research.ged
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Research export. Proposed European links are disconnected. Consult individual notes before merging. 
+2 CONC Unknown dates and unnamed parents are not invented. Source references do not certify every statement
+2 CONC .
+0 @SUB1@ SUBM
+1 NAME Frable Family History Project
+0 @P01@ INDI
+1 NAME Peter /Mosiman/
+2 GIVN Peter
+2 SURN Mosiman
+1 SEX M
+1 REFN P01
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Peter Mosiman. c. 1520, Lauperswil. Proposed root predating the surviving par
+2 CONC ish series.
+1 NOTE UNCONNECTED EUROPEAN RESEARCH CANDIDATE. Not a proven ancestor. Original family position and namesak
+2 CONC es are described in project notes.
+1 BIRT
+2 DATE ABT 1520
+2 NOTE Proposed approximate date only. Lauperswil origin is unverified.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S070@
+3 PAGE Project source S070; consult cited source for evidence and limitations.
+2 SOUR @S075@
+3 PAGE Project source S075; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S070@
+2 PAGE Project source S070; consult cited source for evidence and limitations.
+1 SOUR @S075@
+2 PAGE Project source S075; consult cited source for evidence and limitations.
+0 @P02@ INDI
+1 NAME Jakob /Mosiman/
+2 GIVN Jakob
+2 SURN Mosiman
+1 SEX M
+1 REFN P02
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Jakob Mosiman I. Reported as Peter’s fifth son. Proposed.
+1 NOTE UNPROVED RELATIONSHIP OMITTED FROM TREE: indexed parent candidate(s) P01. Preserved as research only
+2 CONC .
+1 NOTE UNCONNECTED EUROPEAN RESEARCH CANDIDATE. Not a proven ancestor. Original family position and namesak
+2 CONC es are described in project notes.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S075@
+2 PAGE Project source S075; consult cited source for evidence and limitations.
+0 @P03@ INDI
+1 NAME Jakob /Mosiman/
+2 GIVN Jakob
+2 SURN Mosiman
+1 SEX M
+1 REFN P03
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Jakob Mosiman II. Separate namesake in Wilcox’s genealogy. Proposed.
+1 NOTE UNPROVED RELATIONSHIP OMITTED FROM TREE: indexed parent candidate(s) P02. Preserved as research only
+2 CONC .
+1 NOTE UNCONNECTED EUROPEAN RESEARCH CANDIDATE. Not a proven ancestor. Original family position and namesak
+2 CONC es are described in project notes.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S084@
+2 PAGE Project source S084; consult cited source for evidence and limitations.
+0 @P04@ INDI
+1 NAME Hans /Mosiman/
+2 GIVN Hans
+2 SURN Mosiman
+1 SEX M
+1 REFN P04
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Hans Mosiman. Verena Jost. Proposed parents of Christian.
+1 NOTE UNPROVED RELATIONSHIP OMITTED FROM TREE: indexed parent candidate(s) P03. Preserved as research only
+2 CONC .
+1 NOTE UNCONNECTED EUROPEAN RESEARCH CANDIDATE. Not a proven ancestor. Original family position and namesak
+2 CONC es are described in project notes.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S071@
+2 PAGE Project source S071; consult cited source for evidence and limitations.
+1 SOUR @S084@
+2 PAGE Project source S084; consult cited source for evidence and limitations.
+0 @P05@ INDI
+1 NAME Christen /Mosimann/
+2 GIVN Christen
+2 SURN Mosimann
+1 SEX M
+1 REFN P05
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Christen or Christian Mosimann. Barbara Jau in Wilcox. Possible match to the 
+2 CONC Aulennest farmer born in 1633. Link unproved.
+1 NOTE UNPROVED RELATIONSHIP OMITTED FROM TREE: indexed parent candidate(s) P04. Preserved as research only
+2 CONC .
+1 NOTE UNCONNECTED EUROPEAN RESEARCH CANDIDATE. Not a proven ancestor. Original family position and namesak
+2 CONC es are described in project notes.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S063@
+2 PAGE Project source S063; consult cited source for evidence and limitations.
+1 SOUR @S071@
+2 PAGE Project source S071; consult cited source for evidence and limitations.
+1 SOUR @S072@
+2 PAGE Project source S072; consult cited source for evidence and limitations.
+1 SOUR @S074@
+2 PAGE Project source S074; consult cited source for evidence and limitations.
+0 @P06@ INDI
+1 NAME Michell /Mosiman/
+2 GIVN Michell
+2 SURN Mosiman
+1 SEX M
+1 REFN P06
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Michell or Michael Mosiman. Proposed father of Jacob. No verified evidence of
+2 CONC  the Atlantic crossing.
+1 NOTE UNPROVED RELATIONSHIP OMITTED FROM TREE: indexed parent candidate(s) P05. Preserved as research only
+2 CONC .
+1 NOTE UNCONNECTED EUROPEAN RESEARCH CANDIDATE. Not a proven ancestor. Original family position and namesak
+2 CONC es are described in project notes.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S063@
+2 PAGE Project source S063; consult cited source for evidence and limitations.
+1 SOUR @S069@
+2 PAGE Project source S069; consult cited source for evidence and limitations.
+0 @P07@ INDI
+1 NAME Jacob /Musselman/
+2 GIVN Jacob
+2 SURN Musselman
+1 SEX M
+1 REFN P07
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Jacob Musselman, immigrant. Anna Landis and middle name Martin reported by Wi
+2 CONC lcox. European parentage and arrival disputed.
+1 NOTE UNPROVED RELATIONSHIP OMITTED FROM TREE: indexed parent candidate(s) P06. Preserved as research only
+2 CONC .
+1 NOTE Arrival unresolved: by1724 settlement and1743 immigration are conflicting reports. Secondary1730 roa
+2 CONC d and1734 naturalization petition leads require identity checks. Later1769 and1785 passengers are no
+2 CONC t assigned to this Jacob. Anna as sister of Jacob versus Anna Landis as his wife is unresolved.
+1 FAMS @F18@
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+1 SOUR @S067@
+2 PAGE Project source S067; consult cited source for evidence and limitations.
+1 SOUR @S068@
+2 PAGE Project source S068; consult cited source for evidence and limitations.
+1 SOUR @S069@
+2 PAGE Project source S069; consult cited source for evidence and limitations.
+1 SOUR @S191@
+2 PAGE Project source S191; consult cited source for evidence and limitations.
+1 SOUR @S192@
+2 PAGE Project source S192; consult cited source for evidence and limitations.
+1 SOUR @S199@
+2 PAGE Project source S199; consult cited source for evidence and limitations.
+1 SOUR @S200@
+2 PAGE Project source S200; consult cited source for evidence and limitations.
+1 SOUR @S201@
+2 PAGE Project source S201; consult cited source for evidence and limitations.
+1 SOUR @S202@
+2 PAGE Project source S202; consult cited source for evidence and limitations.
+1 SOUR @S212@
+2 PAGE Project source S212; consult cited source for evidence and limitations.
+0 @P08@ INDI
+1 NAME Jacob /Musselman/
+2 GIVN Jacob
+2 SURN Musselman
+1 SEX M
+1 REFN P08
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Jacob Musselman, Allen Township. Maria Bassler, also spelled Basler. Publishe
+2 CONC d genealogy.
+1 FAMS @F13@
+1 FAMC @F18@
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+0 @P09@ INDI
+1 NAME Christian /Musselman/
+2 GIVN Christian
+2 SURN Musselman
+1 SEX M
+1 REFN P09
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Christian Musselman. Elizabeth Geissinger. Upper Milford land purchase report
+2 CONC ed in 1790.
+1 FAMC @F13@
+1 FAMS @F14@
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+0 @P10@ INDI
+1 NAME David /Musselman/
+2 GIVN David
+2 SURN Musselman
+1 SEX M
+1 REFN P10
+2 TYPE Frable project ID
+1 NOTE Original catalog name: David Musselman. Sarah Hiestand. Hosted the 1858 meeting in Upper Milford.
+1 FAMC @F14@
+1 FAMS @F15@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+1 SOUR @S080@
+2 PAGE Project source S080; consult cited source for evidence and limitations.
+0 @P11@ INDI
+1 NAME Jonas /Musselman/
+2 GIVN Jonas
+2 SURN Musselman
+1 SEX M
+1 REFN P11
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Jonas Musselman. 1839–1886. Married Lucy Ann Brunner in 1859.
+1 BIRT
+2 DATE 1839
+2 SOUR @S001@
+3 PAGE Project source S001; consult cited source for evidence and limitations.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S062@
+3 PAGE Project source S062; consult cited source for evidence and limitations.
+2 SOUR @S080@
+3 PAGE Project source S080; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 1886
+2 SOUR @S001@
+3 PAGE Project source S001; consult cited source for evidence and limitations.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S062@
+3 PAGE Project source S062; consult cited source for evidence and limitations.
+2 SOUR @S080@
+3 PAGE Project source S080; consult cited source for evidence and limitations.
+1 FAMS @F1@
+1 FAMC @F15@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+1 SOUR @S080@
+2 PAGE Project source S080; consult cited source for evidence and limitations.
+0 @P12@ INDI
+1 NAME Allen Brunner /Musselman/
+2 GIVN Allen Brunner
+2 SURN Musselman
+1 SEX M
+1 REFN P12
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Allen Brunner Musselman. 1872–1900. Married Alice Baus in 1892. Direct line t
+2 CONC hrough their son.
+1 BIRT
+2 DATE 1872
+2 SOUR @S001@
+3 PAGE Project source S001; consult cited source for evidence and limitations.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S081@
+3 PAGE Project source S081; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 1900
+2 SOUR @S001@
+3 PAGE Project source S001; consult cited source for evidence and limitations.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S081@
+3 PAGE Project source S081; consult cited source for evidence and limitations.
+1 FAMC @F1@
+1 FAMS @F16@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S081@
+2 PAGE Project source S081; consult cited source for evidence and limitations.
+0 @P13@ INDI
+1 NAME P. Ward /Musselman/
+2 GIVN P. Ward
+2 SURN Musselman
+1 SEX M
+1 REFN P13
+2 TYPE Frable project ID
+1 NOTE Original catalog name: P. Ward Musselman. Perth Ward in the family history. Married Edna Mae Cressma
+2 CONC n. Died in 1958.
+1 DEAT
+2 DATE 1958
+2 SOUR @S001@
+3 PAGE Project source S001; consult cited source for evidence and limitations.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S083@
+3 PAGE Project source S083; consult cited source for evidence and limitations.
+1 FAMC @F16@
+1 FAMS @F17@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @P14@ INDI
+1 NAME Pauline G. /Musselman/
+2 GIVN Pauline G.
+2 SURN Musselman
+1 SEX F
+1 REFN P14
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Pauline G. Musselman Thomann. 1920–2004. Married David E. Thomann in 1941.
+1 BIRT
+2 DATE 1920
+2 SOUR @S001@
+3 PAGE Project source S001; consult cited source for evidence and limitations.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S083@
+3 PAGE Project source S083; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 2004
+2 SOUR @S001@
+3 PAGE Project source S001; consult cited source for evidence and limitations.
+2 SOUR @S002@
+3 PAGE Project source S002; consult cited source for evidence and limitations.
+2 SOUR @S083@
+3 PAGE Project source S083; consult cited source for evidence and limitations.
+1 FAMS @F2@
+1 FAMC @F17@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @P15@ INDI
+1 NAME Elizabeth L. /Thomann/
+2 GIVN Elizabeth L.
+2 SURN Thomann
+2 NICK Betty Lou
+1 SEX F
+1 REFN P15
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Elizabeth L. “Betty Lou” Thomann Frable. Married Arthur H. Frable Jr. Connect
+2 CONC s the two branches.
+1 FAMC @F2@
+1 FAMS @F3@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S003@
+2 PAGE Project source S003; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @P16@ INDI
+1 NAME Brian David /Frable/
+2 GIVN Brian David
+2 SURN Frable
+1 SEX M
+1 REFN P16
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Brian David Frable. Amanda. Parentage supported by family testimony and the p
+2 CONC ublished family accounts.
+1 FAMC @F3@
+1 FAMS @F4@
+1 SOUR @S000@
+2 PAGE Project source S000; consult cited source for evidence and limitations.
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S003@
+2 PAGE Project source S003; consult cited source for evidence and limitations.
+1 SOUR @S023@
+2 PAGE Project source S023; consult cited source for evidence and limitations.
+1 SOUR @S033@
+2 PAGE Project source S033; consult cited source for evidence and limitations.
+1 SOUR @S041@
+2 PAGE Project source S041; consult cited source for evidence and limitations.
+0 @P17@ INDI
+1 NAME Arthur H. /Frable/
+2 GIVN Arthur H.
+2 SURN Frable
+2 NSFX Sr.
+1 SEX M
+1 REFN P17
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Arthur H. Frable Sr.. 1920–2000. Married Margaret Davis in 1943. Family confi
+2 CONC rmed father of Junior.
+1 BIRT
+2 DATE 1920
+2 SOUR @S000@
+3 PAGE Project source S000; consult cited source for evidence and limitations.
+2 SOUR @S004@
+3 PAGE Project source S004; consult cited source for evidence and limitations.
+2 SOUR @S014@
+3 PAGE Project source S014; consult cited source for evidence and limitations.
+2 SOUR @S076@
+3 PAGE Project source S076; consult cited source for evidence and limitations.
+2 SOUR @S077@
+3 PAGE Project source S077; consult cited source for evidence and limitations.
+2 SOUR @S078@
+3 PAGE Project source S078; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 2000
+2 SOUR @S000@
+3 PAGE Project source S000; consult cited source for evidence and limitations.
+2 SOUR @S004@
+3 PAGE Project source S004; consult cited source for evidence and limitations.
+2 SOUR @S014@
+3 PAGE Project source S014; consult cited source for evidence and limitations.
+2 SOUR @S076@
+3 PAGE Project source S076; consult cited source for evidence and limitations.
+2 SOUR @S077@
+3 PAGE Project source S077; consult cited source for evidence and limitations.
+2 SOUR @S078@
+3 PAGE Project source S078; consult cited source for evidence and limitations.
+1 FAMS @F5@
+1 FAMC @F6@
+1 FAMS @F19@
+1 SOUR @S000@
+2 PAGE Project source S000; consult cited source for evidence and limitations.
+1 SOUR @S004@
+2 PAGE Project source S004; consult cited source for evidence and limitations.
+1 SOUR @S014@
+2 PAGE Project source S014; consult cited source for evidence and limitations.
+1 SOUR @S076@
+2 PAGE Project source S076; consult cited source for evidence and limitations.
+1 SOUR @S077@
+2 PAGE Project source S077; consult cited source for evidence and limitations.
+1 SOUR @S078@
+2 PAGE Project source S078; consult cited source for evidence and limitations.
+0 @P18@ INDI
+1 NAME Arthur H. /Frable/
+2 GIVN Arthur H.
+2 SURN Frable
+2 NSFX Jr.
+1 SEX M
+1 REFN P18
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Arthur H. Frable Jr.. Betty Lou Thomann. Confirmed father of Brian. Possible 
+2 CONC hospital biography remains provisional.
+1 FAMS @F3@
+1 FAMC @F19@
+1 SOUR @S000@
+2 PAGE Project source S000; consult cited source for evidence and limitations.
+1 SOUR @S004@
+2 PAGE Project source S004; consult cited source for evidence and limitations.
+1 SOUR @S005@
+2 PAGE Project source S005; consult cited source for evidence and limitations.
+1 SOUR @S022@
+2 PAGE Project source S022; consult cited source for evidence and limitations.
+1 SOUR @S076@
+2 PAGE Project source S076; consult cited source for evidence and limitations.
+1 SOUR @S079@
+2 PAGE Project source S079; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @P19@ INDI
+1 NAME David E. /Thomann/
+2 GIVN David E.
+2 SURN Thomann
+1 SEX M
+1 REFN P19
+2 TYPE Frable project ID
+1 NOTE Original catalog name: David E. Thomann. Pauline’s husband and Betty Lou’s father. Harleysville past
+2 CONC or.
+1 FAMS @F2@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S012@
+2 PAGE Project source S012; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @P20@ INDI
+1 NAME David A. /Thomann/
+2 GIVN David A.
+2 SURN Thomann
+1 SEX M
+1 REFN P20
+2 TYPE Frable project ID
+1 NOTE Original catalog name: David A. Thomann. 1950–2025. Betty Lou’s brother and Brian’s uncle.
+1 BIRT
+2 DATE 1950
+2 SOUR @S003@
+3 PAGE Project source S003; consult cited source for evidence and limitations.
+2 SOUR @S041@
+3 PAGE Project source S041; consult cited source for evidence and limitations.
+2 SOUR @S083@
+3 PAGE Project source S083; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 2025
+2 SOUR @S003@
+3 PAGE Project source S003; consult cited source for evidence and limitations.
+2 SOUR @S041@
+3 PAGE Project source S041; consult cited source for evidence and limitations.
+2 SOUR @S083@
+3 PAGE Project source S083; consult cited source for evidence and limitations.
+1 FAMC @F2@
+1 SOUR @S003@
+2 PAGE Project source S003; consult cited source for evidence and limitations.
+1 SOUR @S041@
+2 PAGE Project source S041; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @P21@ INDI
+1 NAME William Brunner /Musselman/
+2 GIVN William Brunner
+2 SURN Musselman
+1 SEX M
+1 REFN P21
+2 TYPE Frable project ID
+1 NOTE Original catalog name: William Brunner Musselman. Allen’s brother. Gospel Worker Society and publish
+2 CONC ing.
+1 FAMC @F1@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+0 @P22@ INDI
+1 NAME Harvey Brunner /Musselman/
+2 GIVN Harvey Brunner
+2 SURN Musselman
+1 SEX M
+1 REFN P22
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Harvey Brunner Musselman. Allen’s brother. Presiding elder.
+1 FAMC @F1@
+1 FAMS @F20@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+1 SOUR @S082@
+2 PAGE Project source S082; consult cited source for evidence and limitations.
+0 @P23@ INDI
+1 NAME Baird Bryan /Musselman/
+2 GIVN Baird Bryan
+2 SURN Musselman
+1 SEX M
+1 REFN P23
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Baird Bryan Musselman. Radio preacher. Collateral branch through Harvey.
+1 FAMC @F20@
+1 SOUR @S082@
+2 PAGE Project source S082; consult cited source for evidence and limitations.
+1 SOUR @S086@
+2 PAGE Project source S086; consult cited source for evidence and limitations.
+0 @P24@ INDI
+1 NAME Louis /Frable/
+2 GIVN Louis
+2 SURN Frable
+1 SEX M
+1 REFN P24
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Louis Frable. Father named in Senior’s obituary.
+1 FAMS @F6@
+1 SOUR @S076@
+2 PAGE Project source S076; consult cited source for evidence and limitations.
+0 @P25@ INDI
+1 NAME Elizabeth /Sachse/
+2 GIVN Elizabeth
+2 SURN Sachse
+1 SEX F
+1 REFN P25
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Elizabeth Sachse Frable. Mother named in Senior’s obituary. Middle name Emma 
+2 CONC reported. See Sachse branch.
+1 FAMS @F6@
+1 SOUR @S076@
+2 PAGE Project source S076; consult cited source for evidence and limitations.
+1 SOUR @S095@
+2 PAGE Project source S095; consult cited source for evidence and limitations.
+1 SOUR @S096@
+2 PAGE Project source S096; consult cited source for evidence and limitations.
+1 SOUR @S097@
+2 PAGE Project source S097; consult cited source for evidence and limitations.
+1 SOUR @S098@
+2 PAGE Project source S098; consult cited source for evidence and limitations.
+1 SOUR @S099@
+2 PAGE Project source S099; consult cited source for evidence and limitations.
+0 @P26@ INDI
+1 NAME Margaret /Davis/
+2 GIVN Margaret
+2 SURN Davis
+1 SEX F
+1 REFN P26
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Margaret Davis Frable. Wife of Arthur Sr. Listed here as probable mother of J
+2 CONC unior pending a direct birth record.
+1 NOTE PROPOSED MOTHERHOOD NOT EXPORTED. Marriage is retained separately. No mother-child link established 
+2 CONC here.
+1 FAMS @F5@
+1 SOUR @S076@
+2 PAGE Project source S076; consult cited source for evidence and limitations.
+0 @P27@ INDI
+1 NAME Beverly /Thomann/
+2 GIVN Beverly
+2 SURN Thomann
+1 REFN P27
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Beverly Thomann. Sister of Betty Lou and David A.
+1 FAMC @F2@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S003@
+2 PAGE Project source S003; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @P28@ INDI
+1 NAME Lucy Ann /Brunner/
+2 GIVN Lucy Ann
+2 SURN Brunner
+1 SEX F
+1 REFN P28
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Lucy Ann Brunner Musselman. Married Jonas. Mother of William, Harvey and Alle
+2 CONC n. Early Gospel Worker.
+1 FAMS @F1@
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+1 SOUR @S082@
+2 PAGE Project source S082; consult cited source for evidence and limitations.
+0 @P29@ INDI
+1 NAME Amanda /Woods/
+2 GIVN Amanda
+2 SURN Woods
+1 SEX F
+1 REFN P29
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Amanda Woods Frable. Married Brian David Frable (P16).
+1 FAMS @F4@
+1 FAMC @F7@
+1 SOUR @S033@
+2 PAGE Project source S033; consult cited source for evidence and limitations.
+1 SOUR @S100@
+2 PAGE Project source S100; consult cited source for evidence and limitations.
+1 SOUR @S101@
+2 PAGE Project source S101; consult cited source for evidence and limitations.
+0 @P30@ INDI
+1 NAME Kennith Glen /Woods/
+2 GIVN Kennith Glen
+2 SURN Woods
+1 SEX M
+1 REFN P30
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Kennith Glen Woods. 1947–2025. Also called Kenny. Family spelling Kenneth.
+1 BIRT
+2 DATE 1947
+2 SOUR @S100@
+3 PAGE Project source S100; consult cited source for evidence and limitations.
+2 SOUR @S101@
+3 PAGE Project source S101; consult cited source for evidence and limitations.
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 2025
+2 SOUR @S100@
+3 PAGE Project source S100; consult cited source for evidence and limitations.
+2 SOUR @S101@
+3 PAGE Project source S101; consult cited source for evidence and limitations.
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+1 FAMS @F7@
+1 FAMC @F8@
+1 SOUR @S100@
+2 PAGE Project source S100; consult cited source for evidence and limitations.
+1 SOUR @S101@
+2 PAGE Project source S101; consult cited source for evidence and limitations.
+1 SOUR @S102@
+2 PAGE Project source S102; consult cited source for evidence and limitations.
+0 @P31@ INDI
+1 NAME Vicki /Corbett/
+2 GIVN Vicki
+2 SURN Corbett
+1 SEX F
+1 REFN P31
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Vicki Corbett Woods. Married Kennith in Woodward on August 19, 1967. Parent r
+2 CONC oles from family notices.
+1 NOTE UNPROVED RELATIONSHIP OMITTED FROM TREE: indexed parent candidate(s) P34 + P35. Preserved as researc
+2 CONC h only.
+1 FAMS @F7@
+1 SOUR @S100@
+2 PAGE Project source S100; consult cited source for evidence and limitations.
+1 SOUR @S101@
+2 PAGE Project source S101; consult cited source for evidence and limitations.
+1 SOUR @S104@
+2 PAGE Project source S104; consult cited source for evidence and limitations.
+0 @P32@ INDI
+1 NAME Raymond Willard /Woods/
+2 GIVN Raymond Willard
+2 SURN Woods
+1 SEX M
+1 REFN P32
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Raymond Willard Woods. 1905–2001. Married Ruby January 12, 1934 in Fairview.
+1 BIRT
+2 DATE 1905
+2 SOUR @S101@
+3 PAGE Project source S101; consult cited source for evidence and limitations.
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S103@
+3 PAGE Project source S103; consult cited source for evidence and limitations.
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 2001
+2 SOUR @S101@
+3 PAGE Project source S101; consult cited source for evidence and limitations.
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S103@
+3 PAGE Project source S103; consult cited source for evidence and limitations.
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+1 FAMS @F8@
+1 FAMC @F10@
+1 SOUR @S101@
+2 PAGE Project source S101; consult cited source for evidence and limitations.
+1 SOUR @S102@
+2 PAGE Project source S102; consult cited source for evidence and limitations.
+1 SOUR @S103@
+2 PAGE Project source S103; consult cited source for evidence and limitations.
+1 SOUR @S106@
+2 PAGE Project source S106; consult cited source for evidence and limitations.
+0 @P33@ INDI
+1 NAME Ruby Leota /Riley/
+2 GIVN Ruby Leota
+2 SURN Riley
+1 SEX F
+1 REFN P33
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Ruby Leota Riley Woods. 1913–2015. Twin of Ruth Leola. Death day disputed.
+1 BIRT
+2 DATE 1913
+2 SOUR @S101@
+3 PAGE Project source S101; consult cited source for evidence and limitations.
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S103@
+3 PAGE Project source S103; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 2015
+2 SOUR @S101@
+3 PAGE Project source S101; consult cited source for evidence and limitations.
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S103@
+3 PAGE Project source S103; consult cited source for evidence and limitations.
+1 FAMS @F8@
+1 FAMC @F11@
+1 SOUR @S101@
+2 PAGE Project source S101; consult cited source for evidence and limitations.
+1 SOUR @S102@
+2 PAGE Project source S102; consult cited source for evidence and limitations.
+1 SOUR @S103@
+2 PAGE Project source S103; consult cited source for evidence and limitations.
+0 @P34@ INDI
+1 NAME George /Corbett/
+2 GIVN George
+2 SURN Corbett
+1 SEX M
+1 REFN P34
+2 TYPE Frable project ID
+1 NOTE Original catalog name: George Corbett. Named as Kennith’s father-in-law. Biological parentage not ch
+2 CONC ecked.
+1 FAMS @F9@
+1 SOUR @S101@
+2 PAGE Project source S101; consult cited source for evidence and limitations.
+1 SOUR @S104@
+2 PAGE Project source S104; consult cited source for evidence and limitations.
+0 @P35@ INDI
+1 NAME Geraldine /Lightfoot/
+2 GIVN Geraldine
+2 SURN Lightfoot
+1 SEX F
+1 REFN P35
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Geraldine Lightfoot Corbett. Named as Kennith’s mother-in-law. Lightfoot from
+2 CONC  Betty’s obituary.
+1 FAMS @F9@
+1 SOUR @S101@
+2 PAGE Project source S101; consult cited source for evidence and limitations.
+1 SOUR @S104@
+2 PAGE Project source S104; consult cited source for evidence and limitations.
+0 @P36@ INDI
+1 NAME Thomas Henry /Woods/
+2 GIVN Thomas Henry
+2 SURN Woods
+1 SEX M
+1 REFN P36
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Thomas Henry Woods. 1858–1916. Married Rosetta January 13, 1902. The 1910 cen
+2 CONC sus and a likely 1900 match list Illinois for Thomas and both parents. Their names remain unknown.
+1 BIRT
+2 DATE 1858
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+2 SOUR @S107@
+3 PAGE Project source S107; consult cited source for evidence and limitations.
+2 SOUR @S135@
+3 PAGE Project source S135; consult cited source for evidence and limitations.
+2 SOUR @S136@
+3 PAGE Project source S136; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 1916
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+2 SOUR @S107@
+3 PAGE Project source S107; consult cited source for evidence and limitations.
+2 SOUR @S135@
+3 PAGE Project source S135; consult cited source for evidence and limitations.
+2 SOUR @S136@
+3 PAGE Project source S136; consult cited source for evidence and limitations.
+1 FAMS @F10@
+1 SOUR @S102@
+2 PAGE Project source S102; consult cited source for evidence and limitations.
+1 SOUR @S106@
+2 PAGE Project source S106; consult cited source for evidence and limitations.
+1 SOUR @S107@
+2 PAGE Project source S107; consult cited source for evidence and limitations.
+1 SOUR @S135@
+2 PAGE Project source S135; consult cited source for evidence and limitations.
+1 SOUR @S136@
+2 PAGE Project source S136; consult cited source for evidence and limitations.
+0 @P37@ INDI
+1 NAME Rosetta C. /Ball/
+2 GIVN Rosetta C.
+2 SURN Ball
+1 SEX F
+1 REFN P37
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Rosetta C. Ball Woods. 1867–1909. Listed as daughter. P45 is probable mother.
+2 CONC  July 4 or 8 disputed.
+1 BIRT
+2 DATE 1867
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+2 SOUR @S107@
+3 PAGE Project source S107; consult cited source for evidence and limitations.
+2 SOUR @S108@
+3 PAGE Project source S108; consult cited source for evidence and limitations.
+2 SOUR @S121@
+3 PAGE Project source S121; consult cited source for evidence and limitations.
+2 SOUR @S122@
+3 PAGE Project source S122; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 1909
+2 SOUR @S102@
+3 PAGE Project source S102; consult cited source for evidence and limitations.
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+2 SOUR @S107@
+3 PAGE Project source S107; consult cited source for evidence and limitations.
+2 SOUR @S108@
+3 PAGE Project source S108; consult cited source for evidence and limitations.
+2 SOUR @S121@
+3 PAGE Project source S121; consult cited source for evidence and limitations.
+2 SOUR @S122@
+3 PAGE Project source S122; consult cited source for evidence and limitations.
+1 FAMS @F10@
+1 FAMC @F21@
+1 SOUR @S102@
+2 PAGE Project source S102; consult cited source for evidence and limitations.
+1 SOUR @S106@
+2 PAGE Project source S106; consult cited source for evidence and limitations.
+1 SOUR @S107@
+2 PAGE Project source S107; consult cited source for evidence and limitations.
+1 SOUR @S108@
+2 PAGE Project source S108; consult cited source for evidence and limitations.
+1 SOUR @S121@
+2 PAGE Project source S121; consult cited source for evidence and limitations.
+1 SOUR @S122@
+2 PAGE Project source S122; consult cited source for evidence and limitations.
+0 @P38@ INDI
+1 NAME Ross Ray /Riley/
+2 GIVN Ross Ray
+2 SURN Riley
+1 SEX M
+1 REFN P38
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Ross Ray Riley. Father named in Ruby’s obituary.
+1 FAMS @F11@
+1 SOUR @S103@
+2 PAGE Project source S103; consult cited source for evidence and limitations.
+0 @P39@ INDI
+1 NAME Maude Alice /Ling/
+2 GIVN Maude Alice
+2 SURN Ling
+1 SEX F
+1 REFN P39
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Maude Alice Ling Riley. Mother named in Ruby’s obituary.
+1 FAMS @F11@
+1 SOUR @S103@
+2 PAGE Project source S103; consult cited source for evidence and limitations.
+1 SOUR @S105@
+2 PAGE Project source S105; consult cited source for evidence and limitations.
+0 @P40@ INDI
+1 NAME Family narrator
+2 GIVN Family narrator
+1 REFN P40
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Family narrator. Child of Amanda and Brian. Personal name omitted.
+1 FAMC @F4@
+1 SOUR @S100@
+2 PAGE Project source S100; consult cited source for evidence and limitations.
+0 @P41@ INDI
+1 NAME Teddy /Woods/
+2 GIVN Teddy
+2 SURN Woods
+1 SEX M
+1 REFN P41
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Teddy Woods. A home with E. H. Ball was reported in 1916.
+1 FAMC @F10@
+1 SOUR @S106@
+2 PAGE Project source S106; consult cited source for evidence and limitations.
+0 @P42@ INDI
+1 NAME Lois /Woods/
+2 GIVN Lois
+2 SURN Woods
+1 SEX F
+1 REFN P42
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Lois Woods. Reportedly adopted by uncle D. C. Ball.
+1 NOTE Adoption by D.C. Ball is reported, not established by an adoption record. No adoptive family link ex
+2 CONC ported.
+1 FAMC @F10@
+1 SOUR @S106@
+2 PAGE Project source S106; consult cited source for evidence and limitations.
+0 @P43@ INDI
+1 NAME Thomas /Woods/
+2 GIVN Thomas
+2 SURN Woods
+1 SEX M
+1 REFN P43
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Thomas Woods. Infant, born and died March 23, 1909.
+1 BIRT
+2 DATE 23 MAR 1909
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+2 SOUR @S107@
+3 PAGE Project source S107; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 23 MAR 1909
+2 SOUR @S106@
+3 PAGE Project source S106; consult cited source for evidence and limitations.
+2 SOUR @S107@
+3 PAGE Project source S107; consult cited source for evidence and limitations.
+1 FAMC @F10@
+1 SOUR @S106@
+2 PAGE Project source S106; consult cited source for evidence and limitations.
+1 SOUR @S107@
+2 PAGE Project source S107; consult cited source for evidence and limitations.
+0 @P44@ INDI
+1 NAME Daniel S. /Ball/
+2 GIVN Daniel S.
+2 SURN Ball
+1 SEX M
+1 REFN P44
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Daniel S. Ball. Born February 1819 in England. Chester marker gives 1908.
+1 BIRT
+2 DATE FEB 1819
+2 PLAC England
+2 SOUR @S112@
+3 PAGE Project source S112; consult cited source for evidence and limitations.
+2 SOUR @S121@
+3 PAGE Project source S121; consult cited source for evidence and limitations.
+2 SOUR @S122@
+3 PAGE Project source S122; consult cited source for evidence and limitations.
+1 DEAT
+2 DATE 1908
+2 SOUR @S112@
+3 PAGE Project source S112; consult cited source for evidence and limitations.
+1 FAMS @F12@
+1 FAMS @F21@
+1 SOUR @S112@
+2 PAGE Project source S112; consult cited source for evidence and limitations.
+1 SOUR @S121@
+2 PAGE Project source S121; consult cited source for evidence and limitations.
+1 SOUR @S122@
+2 PAGE Project source S122; consult cited source for evidence and limitations.
+0 @P45@ INDI
+1 NAME Alvira C. /Ball/
+2 GIVN Alvira C.
+2 SURN Ball
+1 SEX F
+1 REFN P45
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Alvira C. Ball. Wife of P44. New York. Census index gives 1833, marker 1830–1
+2 CONC 912.
+1 NOTE PROPOSED MOTHERHOOD NOT EXPORTED. Marriage is retained separately. No mother-child link established 
+2 CONC here.
+1 NOTE Birth surname not established. Ball is the known married surname. Conflicting1830/1833 birth years r
+2 CONC emain in notes, not a precise birth event.
+1 DEAT
+2 DATE 1912
+2 SOUR @S112@
+3 PAGE Project source S112; consult cited source for evidence and limitations.
+1 FAMS @F12@
+1 SOUR @S112@
+2 PAGE Project source S112; consult cited source for evidence and limitations.
+1 SOUR @S121@
+2 PAGE Project source S121; consult cited source for evidence and limitations.
+1 SOUR @S122@
+2 PAGE Project source S122; consult cited source for evidence and limitations.
+0 @E01@ INDI
+1 NAME Maria /Bassler/
+2 GIVN Maria
+2 SURN Bassler
+1 SEX F
+1 REFN E01
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Maria Bassler. Maria Basler/Bassler. Spouse reported in published genealogy.
+1 FAMS @F13@
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+0 @E02@ INDI
+1 NAME Elizabeth /Geissinger/
+2 GIVN Elizabeth
+2 SURN Geissinger
+1 SEX F
+1 REFN E02
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Elizabeth Geissinger. Spouse reported in published genealogy.
+1 FAMS @F14@
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+0 @E03@ INDI
+1 NAME Sarah /Hiestand/
+2 GIVN Sarah
+2 SURN Hiestand
+1 SEX F
+1 REFN E03
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Sarah Hiestand. Spouse reported in published genealogy.
+1 FAMS @F15@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S062@
+2 PAGE Project source S062; consult cited source for evidence and limitations.
+0 @E04@ INDI
+1 NAME Alice /Baus/
+2 GIVN Alice
+2 SURN Baus
+1 SEX F
+1 REFN E04
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Alice Baus. Spouse reported in published genealogy. Marriage year 1892.
+1 FAMS @F16@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S081@
+2 PAGE Project source S081; consult cited source for evidence and limitations.
+0 @E05@ INDI
+1 NAME Edna Mae /Cressman/
+2 GIVN Edna Mae
+2 SURN Cressman
+1 SEX F
+1 REFN E05
+2 TYPE Frable project ID
+1 NOTE Original catalog name: Edna Mae Cressman. Spouse reported in published genealogy.
+1 FAMS @F17@
+1 SOUR @S001@
+2 PAGE Project source S001; consult cited source for evidence and limitations.
+1 SOUR @S002@
+2 PAGE Project source S002; consult cited source for evidence and limitations.
+1 SOUR @S083@
+2 PAGE Project source S083; consult cited source for evidence and limitations.
+0 @F1@ FAM
+1 HUSB @P11@
+1 WIFE @P28@
+1 CHIL @P12@
+1 CHIL @P21@
+1 CHIL @P22@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F2@ FAM
+1 WIFE @P14@
+1 HUSB @P19@
+1 CHIL @P15@
+1 CHIL @P20@
+1 CHIL @P27@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F3@ FAM
+1 WIFE @P15@
+1 HUSB @P18@
+1 CHIL @P16@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F4@ FAM
+1 HUSB @P16@
+1 WIFE @P29@
+1 CHIL @P40@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F5@ FAM
+1 HUSB @P17@
+1 WIFE @P26@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F6@ FAM
+1 HUSB @P24@
+1 WIFE @P25@
+1 CHIL @P17@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F7@ FAM
+1 HUSB @P30@
+1 WIFE @P31@
+1 CHIL @P29@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F8@ FAM
+1 HUSB @P32@
+1 WIFE @P33@
+1 CHIL @P30@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F9@ FAM
+1 HUSB @P34@
+1 WIFE @P35@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F10@ FAM
+1 HUSB @P36@
+1 WIFE @P37@
+1 CHIL @P32@
+1 CHIL @P41@
+1 CHIL @P42@
+1 CHIL @P43@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F11@ FAM
+1 HUSB @P38@
+1 WIFE @P39@
+1 CHIL @P33@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F12@ FAM
+1 HUSB @P44@
+1 WIFE @P45@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F13@ FAM
+1 HUSB @P08@
+1 WIFE @E01@
+1 CHIL @P09@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F14@ FAM
+1 HUSB @P09@
+1 WIFE @E02@
+1 CHIL @P10@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F15@ FAM
+1 HUSB @P10@
+1 WIFE @E03@
+1 CHIL @P11@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F16@ FAM
+1 HUSB @P12@
+1 WIFE @E04@
+1 CHIL @P13@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F17@ FAM
+1 HUSB @P13@
+1 WIFE @E05@
+1 CHIL @P14@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F18@ FAM
+1 HUSB @P07@
+1 CHIL @P08@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F19@ FAM
+1 HUSB @P17@
+1 CHIL @P18@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F20@ FAM
+1 HUSB @P22@
+1 CHIL @P23@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @F21@ FAM
+1 HUSB @P44@
+1 CHIL @P37@
+1 NOTE Relationships follow project family accounts or explicit testimony. Consult individual citations. Th
+2 CONC is is not a statement that every link has original-record proof.
+0 @S000@ SOUR
+1 TITL Family testimony from Josh, 20 December 2026
+1 REFN S000
+1 NOTE Project source S000. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S001@ SOUR
+1 TITL Pauline’s recollection in the BFC newsletter
+1 REFN S001
+1 NOTE Online source: https://bfchistory.org/society-newsletters/1905-conference-remembering-t-d-gehret-mis
+2 CONC sionary-james-bigley-gospel-herald-bob-smock-camping-ministry-society-newsletter/
+1 NOTE Project source S001. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S002@ SOUR
+1 TITL LeRoy Wilcox, Christian Musselman family
+1 REFN S002
+1 NOTE Online source: https://bfchistory.org/society-newsletters/happy-150th-birthday-bfc-the-christian-mus
+2 CONC selman-family-holiness-movement-connections-sunday-school-work-teach-the-children-society-newsletter
+2 CONC /
+1 NOTE Project source S002. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S003@ SOUR
+1 TITL 2025 BFC yearbook, David A. Thomann, p. xxv
+1 REFN S003
+1 NOTE Online source: https://bfchistory.org/wp-content/uploads/2026/09/2025-Yearbook-digital-no-directorie
+2 CONC s.pdf#page=25
+1 NOTE Project source S003. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S004@ SOUR
+1 TITL 1978 BFC roll and committees
+1 REFN S004
+1 NOTE Online source: https://bfchistory.org/conference/minutes-of-conference/1978-annual-conference-minute
+2 CONC s/
+1 NOTE Project source S004. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S005@ SOUR
+1 TITL BFC pastoral assignments
+1 REFN S005
+1 NOTE Online source: https://bfchistory.org/conference/statistics/pastoral-assignments/
+1 NOTE Project source S005. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S012@ SOUR
+1 TITL 1973 BFC roll and salary appeal
+1 REFN S012
+1 NOTE Online source: https://bfchistory.org/conference/minutes-of-conference/1973-annual-conference-minute
+2 CONC s/
+1 NOTE Project source S012. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S014@ SOUR
+1 TITL 1975 BFC roll, Junior and Senior
+1 REFN S014
+1 NOTE Online source: https://bfchistory.org/conference/minutes-of-conference/1975-annual-conference-minute
+2 CONC s/
+1 NOTE Project source S014. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S022@ SOUR
+1 TITL Kansas biography, identity pending
+1 REFN S022
+1 NOTE Online source: https://ipsr.unit.ku.edu/conferen/kepc14/Arthur_Frable_bio.pdf
+1 NOTE Project source S022. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S023@ SOUR
+1 TITL Kona pastoral biography
+1 REFN S023
+1 NOTE Online source: https://www.konabaptist.church/senior-pastor
+1 NOTE Project source S023. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S033@ SOUR
+1 TITL 2019 Pacific Connector welcome and photo
+1 REFN S033
+1 NOTE Online source: https://www.hpbaptist.net/wp-content/uploads/2020/08/PacCon2019-SepOct.pdf#page=9
+1 NOTE Project source S033. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S041@ SOUR
+1 TITL 2025 BFC yearbook, p. xxvi
+1 REFN S041
+1 NOTE Online source: https://bfchistory.org/wp-content/uploads/2026/09/2025-Yearbook-digital-no-directorie
+2 CONC s.pdf#page=26
+1 NOTE Project source S041. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S062@ SOUR
+1 TITL Taylor, Jonas Musselman and letters
+1 REFN S062
+1 NOTE Online source: https://bfchistory.org/biographies/jonas-musselman/
+1 NOTE Project source S062. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S063@ SOUR
+1 TITL Minder, Der Täuferjäger pp. 19–20
+1 REFN S063
+1 NOTE Online source: https://ghgb.ch/extern/MBlatt2008-35.pdf#page=11
+1 NOTE Project source S063. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S067@ SOUR
+1 TITL GAMEO, Musselman surname
+1 REFN S067
+1 NOTE Online source: https://gameo.org/index.php?title=Musselman_%28Musselmann%2C_Moselmann%29_family
+1 NOTE Project source S067. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S068@ SOUR
+1 TITL Musselman family account p. 97
+1 REFN S068
+1 NOTE Online source: https://www.seekingmyroots.com/members/files/G002192.pdf#page=97
+1 NOTE Project source S068. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S069@ SOUR
+1 TITL Larry Landis research notes
+1 REFN S069
+1 NOTE Online source: https://math.uww.edu/~mcfarlat/pictures/Larry_Landis_document.htm
+1 NOTE Project source S069. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S070@ SOUR
+1 TITL Lauperswil church register catalog
+1 REFN S070
+1 NOTE Online source: https://www.query.sta.be.ch/detail.aspx?ID=220166
+1 NOTE Project source S070. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S071@ SOUR
+1 TITL Lauperswil volume 3
+1 REFN S071
+1 NOTE Online source: https://www.query.sta.be.ch/detail.aspx?ID=225424
+1 NOTE Project source S071. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S072@ SOUR
+1 TITL Rüderswil register catalog
+1 REFN S072
+1 NOTE Online source: https://www.query.sta.be.ch/detail.aspx?ID=220203
+1 NOTE Project source S072. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S074@ SOUR
+1 TITL Hostettler Anabaptist files
+1 REFN S074
+1 NOTE Online source: https://www.query.sta.be.ch/detail.aspx?ID=239469
+1 NOTE Project source S074. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S075@ SOUR
+1 TITL Lauperswil early transcription
+1 REFN S075
+1 NOTE Online source: https://www.query.sta.be.ch/detail.aspx?ID=371360
+1 NOTE Project source S075. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S076@ SOUR
+1 TITL Arthur Sr. obituary, search Frable
+1 REFN S076
+1 NOTE Online source: https://www.genealogybuff.com/pa/pa-wayne.htm
+1 NOTE Project source S076. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S077@ SOUR
+1 TITL Veteran burial index, search Frable
+1 REFN S077
+1 NOTE Online source: https://www.interment.net/united-states/pennsylvania/veterans-burials/records.php?pag
+2 CONC e=694
+1 NOTE Project source S077. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S078@ SOUR
+1 TITL 1989 Scranton alternate
+1 REFN S078
+1 NOTE Online source: https://bfchistory.org/conference/minutes-of-conference/1989-annual-conference-minute
+2 CONC s/
+1 NOTE Project source S078. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S079@ SOUR
+1 TITL 1966 applicant from Moscow
+1 REFN S079
+1 NOTE Online source: https://bfchistory.org/conference/minutes-of-conference/1966-annual-conference-minute
+2 CONC s/
+1 NOTE Project source S079. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S080@ SOUR
+1 TITL Seven Men, founding meeting
+1 REFN S080
+1 NOTE Online source: https://bfchistory.org/history-of-bfc/seven-men/
+1 NOTE Project source S080. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S081@ SOUR
+1 TITL 1900 Allen memorial
+1 REFN S081
+1 NOTE Online source: https://bfchistory.org/conference/minutes-of-conference/1900-annual-conference-minute
+2 CONC s/
+1 NOTE Project source S081. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S082@ SOUR
+1 TITL Harvey Brunner biography
+1 REFN S082
+1 NOTE Online source: https://bfchistory.org/biographies/harvey-brunner-musselman/
+1 NOTE Project source S082. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S083@ SOUR
+1 TITL Pauline memorial, January 2005
+1 REFN S083
+1 NOTE Online source: https://bfchistory.org/society-newsletters/christmas-beulah-mann-and-early-lay-leader
+2 CONC s-society-newsletter-january-2005/
+1 NOTE Project source S083. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S084@ SOUR
+1 TITL Lauperswil volume 2
+1 REFN S084
+1 NOTE Online source: https://www.query.sta.be.ch/detail.aspx?ID=225423
+1 NOTE Project source S084. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S086@ SOUR
+1 TITL B. Bryan biography
+1 REFN S086
+1 NOTE Online source: https://bfchistory.org/biographies/b-bryan-musselman/
+1 NOTE Project source S086. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S095@ SOUR
+1 TITL Walford D. Frable obituary, Scranton Times
+1 REFN S095
+1 NOTE Online source: https://www.legacy.com/us/obituaries/thetimes-tribune/name/walford-frable-obituary?id
+2 CONC =17031302
+1 NOTE Project source S095. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S096@ SOUR
+1 TITL Arthur Harold Frable, Ancestry member tree
+1 REFN S096
+1 NOTE Online source: https://www.ancestry.se/genealogy/records/arthur-frable-24-fts38m
+1 NOTE Project source S096. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S097@ SOUR
+1 TITL WikiTree date comparison, Sachse-43 and memorial 129949458
+1 REFN S097
+1 NOTE Online source: https://plus.wikitree.com/Profiles/Suggestions/ALL/575_1800-1899_31.htm
+1 NOTE Project source S097. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S098@ SOUR
+1 TITL Emma Edith Sachse, compiled family and census citation
+1 REFN S098
+1 NOTE Online source: https://www.wikitree.com/wiki/Sachse-41
+1 NOTE Project source S098. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S099@ SOUR
+1 TITL 1900 Roaring Brook census, older Emma Sachs, cited via S098, image unchecked
+1 REFN S099
+1 NOTE Online source: https://www.familysearch.org/ark:/61903/1:1:M334-7YH
+1 NOTE Project source S099. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S100@ SOUR
+1 TITL Family account of the maternal line
+1 REFN S100
+1 NOTE Project source S100. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S101@ SOUR
+1 TITL Fairview Funeral Home, Kennith Glen Woods
+1 REFN S101
+1 NOTE Online source: https://www.fairviewfuneralhomeinc.com/obituaries/kennith-woods
+1 NOTE Project source S101. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S102@ SOUR
+1 TITL Raymond Willard Woods obituary, Oklahoma Cemeteries
+1 REFN S102
+1 NOTE Online source: https://www.okcemeteries.net/ok-obits/w/woods-rw.htm
+1 NOTE Project source S102. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S103@ SOUR
+1 TITL Fairview Funeral Home, Ruby Leota Woods
+1 REFN S103
+1 NOTE Online source: https://www.fairviewfuneralhomeinc.com/obituaries/ruby-woods
+1 NOTE Project source S103. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S104@ SOUR
+1 TITL Woodward News, Betty Rae Heath, August 23, 2016
+1 REFN S104
+1 NOTE Online source: https://www.okcemeteries.net/woodward/miscobit/heathbrobit.htm
+1 NOTE Project source S104. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S105@ SOUR
+1 TITL FamilySearch, Maude A. Ling, compiled tree lead
+1 REFN S105
+1 NOTE Online source: https://ancestors.familysearch.org/en/L9G8-Y3F/maude-a.-ling-1891-1973
+1 NOTE Project source S105. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S106@ SOUR
+1 TITL Thomas H. Woods obituary transcription
+1 REFN S106
+1 NOTE Online source: https://www.okcemeteries.net/major/chester/WoodsThomas.htm
+1 NOTE Project source S106. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S107@ SOUR
+1 TITL Chester Cemetery register
+1 REFN S107
+1 NOTE Online source: https://www.okcemeteries.net/major/chester/chester.htm
+1 NOTE Project source S107. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S108@ SOUR
+1 TITL Rosetta C. Woods marker photographs
+1 REFN S108
+1 NOTE Online source: https://www.okcemeteries.net/major/chester/woodsrcb.htm
+1 NOTE Project source S108. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S112@ SOUR
+1 TITL Chester, Daniel S. and Alvira C. Ball marker photograph
+1 REFN S112
+1 NOTE Online source: https://www.okcemeteries.net/major/chester/balldasalc.htm
+1 NOTE Project source S112. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S121@ SOUR
+1 TITL 1900 Oklahoma Soundex T1066 roll 4, B400, PDF page 1960
+1 REFN S121
+1 NOTE Online source: https://archive.org/details/soundex1900ok004/page/n1959/mode/1up
+1 NOTE Project source S121. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S122@ SOUR
+1 TITL 1900 Woods County, Bishop Township, ED 216, 7B lines 89–91, T623 roll 1343
+1 REFN S122
+1 NOTE Online source: https://archive.org/details/12thcensusofpopu1343unit/page/n100/mode/1up
+1 NOTE Project source S122. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S135@ SOUR
+1 TITL 1900 Bishop Township, Woods County ED 216, sheet 8A line 49, probable Thomas H. Wood
+1 REFN S135
+1 NOTE Online source: https://archive.org/details/12thcensusofpopu1343unit/page/n101/mode/1up
+1 NOTE Project source S135. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S136@ SOUR
+1 TITL 1910 Bishop Township, Major County ED 167, sheet 4B lines 78–81, Tom H. Woods and Ira Ball
+1 REFN S136
+1 NOTE Online source: https://archive.org/details/13thcensus1910po1262unit/page/n11/mode/1up
+1 NOTE Project source S136. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S191@ SOUR
+1 TITL Pennsylvania German Pioneers I, pp. 726–727, Minerva, list 276 C, October 13, 1769
+1 REFN S191
+1 NOTE Online source: https://archive.org/details/pennsylvaniagerm42stra/page/727/mode/1up
+1 NOTE Project source S191. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S192@ SOUR
+1 TITL Pennsylvania German Pioneers III, pp. 13–14, Lydia, list 332, October 29, 1785
+1 REFN S192
+1 NOTE Online source: https://archive.org/details/pennsylvaniagerm44stra/page/14/mode/1up
+1 NOTE Project source S192. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S199@ SOUR
+1 TITL The Mennonite Encyclopedia user-identified 1957 pp795–796 screenshots
+1 REFN S199
+1 NOTE Project source S199. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S200@ SOUR
+1 TITL Johannes Landis 1747 will German and English comparison with linked annotated scans
+1 REFN S200
+1 NOTE Online source: https://math.uww.edu/~mcfarlat/pictures/landis56.htm
+1 NOTE Project source S200. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S201@ SOUR
+1 TITL Mennonite Heritage Center immigrant brothers Jacob and Samuel family account
+1 REFN S201
+1 NOTE Online source: https://mhep.org/tag/koffel/
+1 NOTE Project source S201. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S202@ SOUR
+1 TITL Yoder Newsletter issue3 April1984 naturalization petition notes7 and10
+1 REFN S202
+1 NOTE Online source: https://yodernewsletter.org/newsletters/v3/
+1 NOTE Project source S202. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 @S212@ SOUR
+1 TITL Adamson study 1730 Swamp Road petition signers citing Davis1876 and Roberts1925
+1 REFN S212
+1 NOTE Online source: https://www.adamsonancestry.com/research/b19.htm
+1 NOTE Project source S212. Local originals and additional research remain in the separate website reposito
+2 CONC ry. No media embedded.
+0 TRLR
