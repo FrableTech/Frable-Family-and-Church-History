@@ -797,3 +797,7 @@
 <a id="S198"></a>
 
 **S198** · [American Weekly Mercury January15 1722/23 printed p6 Elk River advertisement](https://archive.org/download/americanweeklyme04brad/page/n13.jpg) · Ship research only. No Jacob identification.
+
+<a id="S199"></a>
+
+**S199** · [Mennonite Encyclopedia, user-identified 1957, pp. 795–796 screenshots](../Family-History/Mennonite-Encyclopedia-1957.md) · Original user-supplied images archived. Jacob immigration 1743 conflicts with the BFC by-1724 claim. No ship named.

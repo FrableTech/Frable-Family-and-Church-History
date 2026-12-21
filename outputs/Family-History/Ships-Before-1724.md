@@ -34,3 +34,7 @@ The 1769 Minerva and 1785 Lydia Jacob entries are outside this cutoff. They rema
 - S196, [Klaus Wust, Direct German Immigration to Maryland in the 18th Century, pp. 19–20 and note 4](https://loyolanotredamelib.org/php/report05/articles/pdfs/Report37Wustp19-28.pdf). Cites American Weekly Mercury January 15, 1723. His later Schley discussion concerns a different, later migration.
 - S197, [Colonial Society of Massachusetts, December Meeting 1903](https://www.colonialsociety.org/publications/124/december-meeting-1903). Reproduced September 9, 1717 council entry. Original council manuscript not inspected here.
 - S198, [American Weekly Mercury January 15, 1722/23, printed p. 6, scan n13](https://archive.org/download/americanweeklyme04brad/page/n13.jpg). Original page inspected. The old-style January year is 1722, modern historical year 1723. Advertisement gives five-year terms and ten pounds passage money, but no personal or vessel names.
+
+## Later competing account
+
+[S199, encyclopedia screenshots](Mennonite-Encyclopedia-1957.md) assigns immigration in 1743 to Jacob of the Swamp congregation and names Michael as his son. Keep a separate 1743 ship search pending identification. This does not establish that Michael immigrated in the 1740s.
