@@ -23,3 +23,13 @@ The Landis notes locate John Landis’s will, dated September 26, 1747 and prove
 The [Yoder newsletter footnotes](../Source/Sources.md#S165) independently repeat the probate reference. Obtain the original will and compare Jacob’s signature with deeds. Also distinguish Michael, the immigrant’s son in Pennsylvania, from the proposed European father of the same name.
 
 The family confirmation establishes our working pedigree through the Jacobs. It supplies no new European birth dates, ship identification or parish entries.
+
+## Where the Friesenheim information came from
+
+The citation trail is Larry Landis’s research notes → Richard W. Davis, *The Musselman/Moisman Family*, MennoSearch, 2007, p. 6 (Landis endnote 36). Davis’s original page and its own footnotes have not been obtained. Landis explicitly describes Jacob and Samuel’s proposed fatherhood as Davis’s reconstruction.
+
+An independently located [published census extract](../Source/Sources.md#S167) lists Michael Moselmann under Friesenheim in the 1717 material. It names no children. Its later 1724 section cites archive number 77/6707 and lists Michael Musselmann under Zuzenhausen. That is a distinct locality, and the extract cannot verify the claimed 1724 Friesenheim tenancy.
+
+The extract reproduces pages from *Palatine Mennonite Census Lists, 1664–1793*. [Catalog records](../Source/Sources.md#S168) identify the 1987 compilers as Hermann and Gertrud Guth and J. Lemar and Lois Ann Mast. An [earlier edition catalog](../Source/Sources.md#S169) identifies original material at Karlsruhe State Archives.
+
+We have a named 1717 resident and a route toward the records behind the account. We still lack the specific 1724 Friesenheim entry and a document naming Jacob as Michael’s son. Requesting or locating Davis’s p. 6 with its source notes is the next dependency before identifying the relevant tenancy file.

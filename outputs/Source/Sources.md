@@ -669,3 +669,15 @@
 <a id="S166"></a>
 
 **S166** · Family confirmation through immigrant Jacob and son Jacob, current research session · P07 P08.
+
+<a id="S167"></a>
+
+**S167** · [Palatine Mennonite census extracts, Friesenheim 1717 and archive 77/6707, 1724](https://frantzdigitizedlibrary.com/wp-content/uploads/2017/04/frantz-families-in-germany.pdf#page=6) · Source tracing, no father-son proof.
+
+<a id="S168"></a>
+
+**S168** · [Catalog, Palatine Mennonite Census Lists, 1987](https://catalog.mhgswichita.org/bib/1571) · Source tracing, no father-son proof.
+
+<a id="S169"></a>
+
+**S169** · [Regional catalog, earlier Palatine census edition from Karlsruhe originals](https://rpb.lbz-rlp.de/107t01015144) · Source tracing, no father-son proof.
