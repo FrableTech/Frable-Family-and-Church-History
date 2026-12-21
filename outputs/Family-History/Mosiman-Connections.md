@@ -33,3 +33,9 @@ An independently located [published census extract](../Source/Sources.md#S167) l
 The extract reproduces pages from *Palatine Mennonite Census Lists, 1664–1793*. [Catalog records](../Source/Sources.md#S168) identify the 1987 compilers as Hermann and Gertrud Guth and J. Lemar and Lois Ann Mast. An [earlier edition catalog](../Source/Sources.md#S169) identifies original material at Karlsruhe State Archives.
 
 We have a named 1717 resident and a route toward the records behind the account. We still lack the specific 1724 Friesenheim entry and a document naming Jacob as Michael’s son. Requesting or locating Davis’s p. 6 with its source notes is the next dependency before identifying the relevant tenancy file.
+
+## Search for Davis’s actual page 6
+
+Page 6 and its footnotes remain unrecovered. Searches located [Wolfe family notes](../Source/Sources.md#S170) citing Davis’s collection by identifiers such as Musselman B4. This entry concerns a collateral Christian, not proof for Michael’s son Jacob. The link leads to [Davis’s professional website](../Source/Sources.md#S171), which identifies MennoSearch as his research site.
+
+The MennoSearch link could not be read. An Internet Archive index request timed out. Neither failure establishes that the study is lost. No message has been sent and no paid research ordered. The precise request to pursue is the 2007 Musselman/Moisman family notes, page 6 plus preceding and following pages, with bibliography and all citations for Michael at Friesenheim in 1717 and 1724 and for the proposed sons Jacob and Samuel. A family code and archival file reference should be captured from the original before assigning the record to a repository.

@@ -681,3 +681,11 @@
 <a id="S169"></a>
 
 **S169** · [Regional catalog, earlier Palatine census edition from Karlsruhe originals](https://rpb.lbz-rlp.de/107t01015144) · Source tracing, no father-son proof.
+
+<a id="S170"></a>
+
+**S170** · [Wolfe notes, collateral Christian Musselman, Davis family code B4](https://websites.umich.edu/~bobwolfe/gen/mn/m11795x7293.htm) · Source locator only.
+
+<a id="S171"></a>
+
+**S171** · [Richard W. Davis professional website, MennoSearch link](https://richarddavisgenealogist.wordpress.com/) · Source locator only.
