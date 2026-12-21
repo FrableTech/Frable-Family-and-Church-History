@@ -689,3 +689,59 @@
 <a id="S171"></a>
 
 **S171** · [Richard W. Davis professional website, MennoSearch link](https://richarddavisgenealogist.wordpress.com/) · Source locator only.
+
+<a id="S172"></a>
+
+**S172** · [Jonas Musselman research notes](https://bfchistory.org/biographies/jonas-musselman-notes/) · BFC collection and source audit.
+
+<a id="S173"></a>
+
+**S173** · [People Connections](https://bfchistory.org/biographies/people-connections/) · BFC collection and source audit.
+
+<a id="S174"></a>
+
+**S174** · [In the Heart of Quakertown](https://bfchistory.org/local-church-history/in-the-heart-of-quakertown/) · BFC collection and source audit.
+
+<a id="S175"></a>
+
+**S175** · [Sisters in Service, Gospel Worker history](https://bfchistory.org/history-of-bfc/sisters-in-service-the-history-of-the-gospel-worker-society/) · BFC collection and source audit.
+
+<a id="S176"></a>
+
+**S176** · [Sisters](https://bfchistory.org/biographies/sisters/) · BFC collection and source audit.
+
+<a id="S177"></a>
+
+**S177** · [Biography of W. B. Musselman newsletter](https://bfchistory.org/society-newsletters/biography-of-wb-musselman-michael-yoder-landis-ch-brunner-society-newsletter/) · BFC collection and source audit.
+
+<a id="S178"></a>
+
+**S178** · [Gospel Workers in the 1890s newsletter](https://bfchistory.org/society-newsletters/emmaus-100th-anniversary-poem-lancasters-50th-anniversary-history-the-gehret-family-gospel-workers-in-the-1890s/) · BFC collection and source audit.
+
+<a id="S179"></a>
+
+**S179** · [Coopersburg Cemetery name index](https://bfchistory.org/cemetery-indexes/coopersburg-cemetery-name-index/) · BFC collection and source audit.
+
+<a id="S180"></a>
+
+**S180** · [Preachers on the Move](https://bfchistory.org/history-of-bfc/preachers-on-the-move/) · BFC collection and source audit.
+
+<a id="S181"></a>
+
+**S181** · [The Coopersburg Story](https://bfchistory.org/local-church-history/the-coopersburg-story/) · BFC collection and source audit.
+
+<a id="S182"></a>
+
+**S182** · [1997 newsletter, Gospel Banner microfilm acquisition](https://bfchistory.org/society-newsletters/eusebius-hershey-goes-to-canada-donation-service-and-womens-missionary-society-society-newsletter/) · BFC collection and source audit.
+
+<a id="S183"></a>
+
+**S183** · [Brothers Knerr newsletter](https://bfchistory.org/society-newsletters/church-news-from-1963-evangelical-mennonites-on-slavery-the-brothers-knerr-church-plants-1987-pacifism-society-news/) · BFC collection and source audit.
+
+<a id="S184"></a>
+
+**S184** · [1908 General Conference minutes](https://bfchistory.org/conference/minutes-of-general-conference/1908-general-conference-minutes/) · BFC collection and source audit.
+
+<a id="S185"></a>
+
+**S185** · [1912 General Conference minutes](https://bfchistory.org/conference/minutes-of-general-conference/1912-general-conference-minutes/) · BFC collection and source audit.
