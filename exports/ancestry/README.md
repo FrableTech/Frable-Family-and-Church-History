@@ -48,3 +48,13 @@ Run from the project root
 The builder reads the existing CSV indexes and writes only within this export directory. The validator checks syntax, line sizes, character encoding, pointer resolution, reciprocal family references, relationship exclusions and absence of parentage cycles. It is not a full GEDCOM standards validator or a test of Ancestry's importer. No file has been uploaded to Ancestry by the assistant.
 
 For this export, SHA-256 checks confirmed all 101 pre-existing tracked project files were byte-for-byte unchanged. Website preservation is independent of the new Git commit containing only exports/ancestry files.
+
+## If Ancestry shows only Peter
+
+The original GEDCOM contains 50 people but begins with Peter, a deliberately unconnected research candidate. A tree centered on him can appear to contain only him. First use **Find in tree → List of all people**, and search for Brian David Frable or Amanda Woods. If present, select that person and set the tree's home person in Tree Settings. There is no need to upload again merely to change the displayed branch.
+
+Frable-Family-Connected-First.ged is an alternative with the same 50 people, families and sources, starting with the Family narrator placeholder. Record order alone does not guarantee Ancestry's choice of home person. If the imported all-people list truly contains only Peter, try this copy as a separate private test tree and report any import warning. Do not delete the existing tree as part of troubleshooting.
+
+Reproduce the alternative after running build_gedcom.py
+
+    python3 exports/ancestry/start_with_connected_family.py
