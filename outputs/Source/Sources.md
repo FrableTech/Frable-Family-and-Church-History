@@ -849,3 +849,7 @@
 <a id="S211"></a>
 
 **S211** · [Bern archive FW4455 Mosimann Lauperswil image dated1932](https://dls.sta.be.ch/records/455382) · [English archive guide](../Family-History/Bern-Mosimann-Archive.md). Catalog inspected, no new parentage proved.
+
+<a id="S212"></a>
+
+**S212** · [Adamson study, 1730 Swamp Road petition](https://www.adamsonancestry.com/research/b19.htm) · Secondary citation trail, originals not inspected.

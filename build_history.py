@@ -21,6 +21,7 @@ chapters['Family-History/Jacob-Anna-Landis']='Jacob, Anna and Landis records'
 chapters['Family-History/Pioneers-Family-Page-Guide']='Passenger index page guide'
 chapters['Family-History/Samuel-1732-John-Anna']='Hans and Anna on Samuel, 1732'
 chapters['Family-History/Bern-Mosimann-Archive']='Bern Mosimann archive in English'
+chapters['Family-History/Musselman-Arrival-Timeline']='Musselman arrivals and chronology'
 ids={p+'.md':'chapter'+str(i) for i,p in enumerate(chapters)}
 ids.update({'README.md':'home','Source/Sources.md':'sources','Source/Lineage.md':'people','Diagrams/Family.md':'charts'})
 images=list(sorted(Path('Diagrams').glob('*.svg')))+list(sorted(p for p in Path('Source/Originals').iterdir() if p.suffix in ('.png','.jpg')))
@@ -72,7 +73,7 @@ out.append('</section>'+horizontal_timeline.render(people,timeline.render(people
 out.append('''<h2>Where the records leave gaps</h2><div class="grid"><div class="card"><div class="tag">Frable</div><h3><a href="#chapter1">Who were Louis’s parents?</a></h3>The family remembers Kunkletown. A county history traces local Frables to Moses, but the generations connecting Louis to that household remain unknown. England and Switzerland are competing origin claims.</div><div class="card"><div class="tag">Mosiman and Musselman</div><h3><a href="#chapter4">Who crossed the Atlantic?</a></h3>The proposed Swiss line reaches Peter Mosiman around 1520. The relationship between Michael Mosiman and Jacob Musselman and the ship of arrival remain open.</div><div class="card"><div class="tag">Woods and Ball</div><h3><a href="#imgBall-1900-rows">Read the 1900 census</a></h3>Rosetta appears as Daniel’s daughter in Oklahoma Territory. Daniel and both his parents were recorded as English-born. His parents’ names are still unknown.</div><div class="card"><div class="tag">Woods</div><h3><a href="#chapter6">Where was Thomas’s family from?</a></h3>Two censuses point to Illinois for Thomas and both parents. See the 1910 household with his sons and nephew Ira Ball.</div><div class="card"><div class="tag">Church history</div><h3><a href="#chapter8">The Upper Milford meeting</a></h3>In 1858 David Musselman hosted a gathering in his home. Follow the family through the congregations, publications and ministries that grew over the next generations.</div></div></section>
 <section id="stories"><h2>Chapters</h2><div class="grid">''')
 for i,(path,title) in enumerate(chapters.items()):
-    out.append(f'<div class="card"><small>{i+1:02} · {"Family" if i<8 else "Church"}</small><h3>{link("chapter"+str(i),title)}</h3></div>')
+    out.append(f'<div class="card"><small>{i+1:02} · {"Family" if path.startswith("Family-History/") else "Church"}</small><h3>{link("chapter"+str(i),title)}</h3></div>')
 out.append('</div></section>')
 for path,id in list(ids.items())[:len(chapters)]:
     out.append(f'<article id="{id}">'+chapter(path)+'<p><a href="#stories">↑ All chapters</a></p></article>')
