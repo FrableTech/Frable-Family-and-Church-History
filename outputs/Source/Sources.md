@@ -853,3 +853,7 @@
 <a id="S212"></a>
 
 **S212** · [Adamson study, 1730 Swamp Road petition](https://www.adamsonancestry.com/research/b19.htm) · Secondary citation trail, originals not inspected.
+
+<a id="S213"></a>
+
+**S213** · [Al Roberts, Harleysville: 100 Years of Faith for the Family (1997), pp. 25–26](https://bfchistory.org/documents/papers/Harleysvillehistory.pdf#page=29) · [C03](../Church-History/History.md#C03) · [P18](Lineage.md#P18) [P19](Lineage.md#P19). Scanned printed pages 25–26 inspected; retrospective account of Thomann’s departure and Arthur’s call under the new procedure. Exact installation date not established.

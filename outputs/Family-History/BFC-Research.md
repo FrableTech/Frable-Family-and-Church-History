@@ -187,3 +187,4 @@ The table includes existing project references and newly located pages. Older en
 | S183 | [Brothers Knerr newsletter](https://bfchistory.org/society-newsletters/church-news-from-1963-evangelical-mennonites-on-slavery-the-brothers-knerr-church-plants-1987-pacifism-society-news/) | P07 P08 P09 P10 P11 P12 P13 P14 P15 P16 P17 P18 P19 P21 P22 P28 |
 | S184 | [1908 General Conference minutes](https://bfchistory.org/conference/minutes-of-general-conference/1908-general-conference-minutes/) | P07 P08 P09 P10 P11 P12 P13 P14 P15 P16 P17 P18 P19 P21 P22 P28 |
 | S185 | [1912 General Conference minutes](https://bfchistory.org/conference/minutes-of-general-conference/1912-general-conference-minutes/) | P07 P08 P09 P10 P11 P12 P13 P14 P15 P16 P17 P18 P19 P21 P22 P28 |
+| S213 | [Al Roberts, Harleysville: 100 Years of Faith for the Family (1997), pp. 25–26](https://bfchistory.org/documents/papers/Harleysvillehistory.pdf#page=29) | P18 P19 |
