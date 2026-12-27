@@ -48,6 +48,10 @@ def render(people):
  (1968,'Church','Arthur Frable listed as a candidate','Bible Fellowship Church conference minutes.','Recorded','S006'),
  (1969,'Church','Arthur Frable at Lehighton','Local history reports ministry in 1969–1971, with an assignment-date discrepancy in conference charts.','Recorded','S008'),
  (1971,'Church','Ordination service authorized','November 18 · Ebenezer, Bethlehem. Conference authorization survives.','Recorded','S010'),
+ (1974,'Church','Harleysville pastorate vacancy begins','September 15 · Ministerial Relations Committee report.','Recorded','S214'),
+ (1975,'Church','Arthur H. Frable Jr. begins at Harleysville','January 19 · Blandon resignation and Harleysville pastorate effective the same day; not the installation date.','Recorded','S214'),
+ (1975,'Church','Two Arthur H. Frables on the conference roll','October 13 · Original yearbook names Junior at Harleysville and Senior at Scranton.','Recorded','S216'),
+ (1978,'Church','Arthur H. Frable Jr. resigns from Harleysville','December 3 · Effective date; does not date the end of his ministry.','Recorded','S215'),
  (2026,'Research','Family archive assembled locally','Family history, church history, lineage and source archive brought together.','Recorded','stories')]
  for row in rows:add(*row)
  events.sort(key=lambda x:(x['year'],x['title']))

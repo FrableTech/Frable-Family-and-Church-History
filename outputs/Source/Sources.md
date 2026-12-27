@@ -857,3 +857,15 @@
 <a id="S213"></a>
 
 **S213** · [Al Roberts, Harleysville: 100 Years of Faith for the Family (1997), pp. 25–26](https://bfchistory.org/documents/papers/Harleysvillehistory.pdf#page=29) · [C03](../Church-History/History.md#C03) · [P18](Lineage.md#P18) [P19](Lineage.md#P19). Scanned printed pages 25–26 inspected; retrospective account of Thomann’s departure and Arthur’s call under the new procedure. Exact installation date not established.
+
+<a id="S214"></a>
+
+**S214** · [1975 BFC Yearbook, Ministerial Relations Committee report, printed p. 33](https://bfchistory.org/documents/yearbooks/1975-yearbook.pdf#page=49) · [C03](../Church-History/History.md#C03) · [P18](Lineage.md#P18). Scanned printed p. 33 inspected. Harleysville vacancy September 15, 1974; Blandon resignation and Harleysville pastorate both effective January 19, 1975. Does not date the call vote or ceremony.
+
+<a id="S215"></a>
+
+**S215** · [1979 BFC Yearbook, Ministerial Relations Committee report, printed p. 36](https://bfchistory.org/documents/yearbooks/1979-yearbook.pdf#page=46) · [C03](../Church-History/History.md#C03) · [P18](Lineage.md#P18). Scanned printed p. 36 inspected. Arthur’s Harleysville resignation effective December 3, 1978; Paul G. Zimmerman’s pastorate effective July 11, 1979.
+
+<a id="S216"></a>
+
+**S216** · [1975 BFC Yearbook, Annual Conference opening roll, PDF p. 17](https://bfchistory.org/documents/yearbooks/1975-yearbook.pdf#page=17) · [C03](../Church-History/History.md#C03) [F03](../Family-History/History.md#F03) · [P17](Lineage.md#P17) [P18](Lineage.md#P18). Scanned opening roll inspected. October 13, 1975: Junior at Harleysville; Senior at Scranton. Original reads Arthur H. Frable, Jr.; the online transcription’s E is an error. Same-page roles corroborate distinct identities, not kinship on their own.
